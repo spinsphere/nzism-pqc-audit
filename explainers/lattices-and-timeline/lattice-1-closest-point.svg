@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The puzzle underneath</title>
+<desc id="d">Two different pairs of arrows generate the same grid of points. Finding the grid point closest to a target is easy with the short pair and misleading with the long skewed pair.</desc>
+<style>
+@keyframes k1{0%{opacity:1}23.33%{opacity:1}25.00%,100%{opacity:0}} .k1{animation:k1 24s linear infinite}
+@keyframes k2{0%,25.00%{opacity:0}26.67%{opacity:1}48.33%{opacity:1}50.00%,100%{opacity:0}} .k2{animation:k2 24s linear infinite}
+@keyframes k3{0%,50.00%{opacity:0}51.67%{opacity:1}71.25%{opacity:1}72.92%,100%{opacity:0}} .k3{animation:k3 24s linear infinite}
+@keyframes k4{0%,72.92%{opacity:0}74.58%{opacity:1}100%{opacity:1}} .k4{animation:k4 24s linear infinite}
+@keyframes k5{0%,50.00%{opacity:0}51.67%{opacity:1}100%{opacity:1}} .k5{animation:k5 24s linear infinite}
+@keyframes k6{0%,58.33%{opacity:0}60.00%{opacity:1}71.25%{opacity:1}72.92%,100%{opacity:0}} .k6{animation:k6 24s linear infinite}
+@keyframes k7{0%,81.25%{opacity:0}82.92%{opacity:1}100%{opacity:1}} .k7{animation:k7 24s linear infinite}
+@keyframes k8{0%{opacity:1}23.75%{opacity:1}25.00%,100%{opacity:0}} .k8{animation:k8 24s linear infinite}
+@keyframes k9{0%,25.00%{opacity:0}26.25%{opacity:1}48.75%{opacity:1}50.00%,100%{opacity:0}} .k9{animation:k9 24s linear infinite}
+@keyframes k10{0%,50.00%{opacity:0}51.25%{opacity:1}71.67%{opacity:1}72.92%,100%{opacity:0}} .k10{animation:k10 24s linear infinite}
+@keyframes k11{0%,72.92%{opacity:0}74.17%{opacity:1}100%{opacity:1}} .k11{animation:k11 24s linear infinite}
+@media (prefers-reduced-motion: reduce){*{animation-delay:-21s!important;animation-play-state:paused!important}}
+</style>
+<rect x="0.0" y="0.0" width="720.0" height="660.0" fill="#0B1218" rx="10" />
+<text x="30.0" y="44.0" font-size="25" fill="#00E5FF" text-anchor="start" font-weight="700" >The puzzle underneath</text>
+<defs><clipPath id="v"><rect x="20" y="70" width="680" height="480"/></clipPath></defs>
+<rect x="20.0" y="70.0" width="680.0" height="480.0" fill="#0d1a26" rx="8" />
+<circle cx="50.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="70.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="90.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="70.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="90.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="110.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="130.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="150.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="170.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="150.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="170.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="190.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="210.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="230.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="250.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="230.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="250.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="270.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="290.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="310.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="330.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="310.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="330.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="350.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="370.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="390.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="410.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="390.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="410.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="430.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="450.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="470.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="490.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="470.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="490.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="510.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="530.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="550.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="570.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="550.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="570.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="590.0" cy="360.0" r="5" fill="#9EADBD" />
+<circle cx="610.0" cy="290.0" r="5" fill="#9EADBD" />
+<circle cx="630.0" cy="220.0" r="5" fill="#9EADBD" />
+<circle cx="650.0" cy="150.0" r="5" fill="#9EADBD" />
+<circle cx="630.0" cy="500.0" r="5" fill="#9EADBD" />
+<circle cx="650.0" cy="430.0" r="5" fill="#9EADBD" />
+<circle cx="670.0" cy="360.0" r="5" fill="#9EADBD" />
+<g class="k1"><line x1="250.0" y1="430.0" x2="321.0" y2="430.0" stroke="#4CAF7E" stroke-width="4" /><polygon points="330.0,430.0 317.4,423.9 317.4,436.1" fill="#4CAF7E"/><line x1="250.0" y1="430.0" x2="267.5" y2="368.7" stroke="#4CAF7E" stroke-width="4" /><polygon points="270.0,360.0 260.7,370.4 272.4,373.8" fill="#4CAF7E"/><circle cx="250.0" cy="430.0" r="7" fill="#E8EEF5" /></g>
+<g class="k2"><line x1="250.0" y1="430.0" x2="522.0" y2="294.0" stroke="#FFB84D" stroke-width="4" /><polygon points="530.0,290.0 516.0,290.2 521.4,301.1" fill="#FFB84D"/><line x1="250.0" y1="430.0" x2="622.1" y2="224.4" stroke="#FFB84D" stroke-width="4" /><polygon points="630.0,220.0 616.0,220.8 621.9,231.4" fill="#FFB84D"/><circle cx="250.0" cy="430.0" r="7" fill="#E8EEF5" /></g>
+<g class="k3"><line x1="250.0" y1="430.0" x2="321.0" y2="430.0" stroke="#4CAF7E" stroke-width="4" /><polygon points="330.0,430.0 317.4,423.9 317.4,436.1" fill="#4CAF7E"/><line x1="250.0" y1="430.0" x2="267.5" y2="368.7" stroke="#4CAF7E" stroke-width="4" /><polygon points="270.0,360.0 260.7,370.4 272.4,373.8" fill="#4CAF7E"/><circle cx="250.0" cy="430.0" r="7" fill="#E8EEF5" /></g>
+<g class="k4"><line x1="250.0" y1="430.0" x2="522.0" y2="294.0" stroke="#FFB84D" stroke-width="4" /><polygon points="530.0,290.0 516.0,290.2 521.4,301.1" fill="#FFB84D"/><line x1="250.0" y1="430.0" x2="622.1" y2="224.4" stroke="#FFB84D" stroke-width="4" /><polygon points="630.0,220.0 616.0,220.8 621.9,231.4" fill="#FFB84D"/><circle cx="250.0" cy="430.0" r="7" fill="#E8EEF5" /></g>
+<g class="k5"><circle cx="412.0" cy="237.0" r="9" fill="#FF6B6B" /><circle cx="412.0" cy="237.0" r="16" fill="none" stroke="#FF6B6B" stroke-width="2"/></g>
+<g clip-path="url(#v)"><g class="k6"><line x1="250.0" y1="430.0" x2="321.0" y2="430.0" stroke="#4CAF7E" stroke-width="3" /><polygon points="330.0,430.0 317.4,423.9 317.4,436.1" fill="#4CAF7E"/><line x1="330.0" y1="430.0" x2="347.5" y2="368.7" stroke="#4CAF7E" stroke-width="3" /><polygon points="350.0,360.0 340.7,370.4 352.4,373.8" fill="#4CAF7E"/><line x1="350.0" y1="360.0" x2="367.5" y2="298.7" stroke="#4CAF7E" stroke-width="3" /><polygon points="370.0,290.0 360.7,300.4 372.4,303.8" fill="#4CAF7E"/><line x1="370.0" y1="290.0" x2="387.5" y2="228.7" stroke="#4CAF7E" stroke-width="3" /><polygon points="390.0,220.0 380.7,230.4 392.4,233.8" fill="#4CAF7E"/><circle cx="390.0" cy="220.0" r="13" fill="none" stroke="#4CAF7E" stroke-width="5"/></g></g>
+<g clip-path="url(#v)"><g class="k7"><line x1="250.0" y1="430.0" x2="-22.0" y2="566.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-30.0,570.0 -16.0,569.8 -21.4,558.9" fill="#FFB84D"/><line x1="-30.0" y1="570.0" x2="-302.0" y2="706.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-310.0,710.0 -296.0,709.8 -301.4,698.9" fill="#FFB84D"/><line x1="-310.0" y1="710.0" x2="-582.0" y2="846.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-590.0,850.0 -576.0,849.8 -581.4,838.9" fill="#FFB84D"/><line x1="-590.0" y1="850.0" x2="-862.0" y2="986.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-870.0,990.0 -856.0,989.8 -861.4,978.9" fill="#FFB84D"/><line x1="-870.0" y1="990.0" x2="-1142.0" y2="1126.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-1150.0,1130.0 -1136.0,1129.8 -1141.4,1118.9" fill="#FFB84D"/><line x1="-1150.0" y1="1130.0" x2="-1422.0" y2="1266.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-1430.0,1270.0 -1416.0,1269.8 -1421.4,1258.9" fill="#FFB84D"/><line x1="-1430.0" y1="1270.0" x2="-1702.0" y2="1406.0" stroke="#FFB84D" stroke-width="3" /><polygon points="-1710.0,1410.0 -1696.0,1409.8 -1701.4,1398.9" fill="#FFB84D"/><line x1="-1710.0" y1="1410.0" x2="-1337.9" y2="1204.4" stroke="#FFB84D" stroke-width="3" /><polygon points="-1330.0,1200.0 -1344.0,1200.8 -1338.1,1211.4" fill="#FFB84D"/><line x1="-1330.0" y1="1200.0" x2="-957.9" y2="994.4" stroke="#FFB84D" stroke-width="3" /><polygon points="-950.0,990.0 -964.0,990.8 -958.1,1001.4" fill="#FFB84D"/><line x1="-950.0" y1="990.0" x2="-577.9" y2="784.4" stroke="#FFB84D" stroke-width="3" /><polygon points="-570.0,780.0 -584.0,780.8 -578.1,791.4" fill="#FFB84D"/><line x1="-570.0" y1="780.0" x2="-197.9" y2="574.4" stroke="#FFB84D" stroke-width="3" /><polygon points="-190.0,570.0 -204.0,570.8 -198.1,581.4" fill="#FFB84D"/><line x1="-190.0" y1="570.0" x2="182.1" y2="364.4" stroke="#FFB84D" stroke-width="3" /><polygon points="190.0,360.0 176.0,360.8 181.9,371.4" fill="#FFB84D"/><line x1="190.0" y1="360.0" x2="562.1" y2="154.4" stroke="#FFB84D" stroke-width="3" /><polygon points="570.0,150.0 556.0,150.8 561.9,161.4" fill="#FFB84D"/><circle cx="570.0" cy="150.0" r="13" fill="none" stroke="#FFB84D" stroke-width="5"/></g></g>
+<g class="k8"><text x="360.0" y="588.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >A lattice: every point you can reach by taking</text><text x="360.0" y="618.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >whole steps along two arrows.</text></g>
+<g class="k9"><text x="360.0" y="588.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >Swap in long, skewed arrows: they reach</text><text x="360.0" y="618.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >exactly the same points.</text></g>
+<g class="k10"><text x="360.0" y="588.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >Puzzle: which point is closest to the red one?</text><text x="360.0" y="618.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >With short arrows, just step and round.</text></g>
+<g class="k11"><text x="360.0" y="588.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >With only the skewed arrows, the same method</text><text x="360.0" y="618.0" font-size="21" fill="#E8EEF5" text-anchor="middle" font-weight="400" >lands far away. That gap is the secret.</text></g>
+</svg>
