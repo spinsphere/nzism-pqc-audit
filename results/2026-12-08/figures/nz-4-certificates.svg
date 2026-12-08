@@ -1,58 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect x="0.0" y="0.0" width="900.0" height="510.0" fill="#0B1218" rx="0" />
 <text x="40.0" y="36.0" font-size="20" fill="#00E5FF" text-anchor="start" font-weight="700">Certificates are all still classical</text>
-<text x="40.0" y="58.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400">115 targets, 8 December 2026; certificate served to a modern client</text>
+<text x="40.0" y="58.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="400">115 targets, 8 December 2026; certificate served to a modern client</text>
 <rect x="47.0" y="76.0" width="256.0" height="86.0" fill="#0d1a26" rx="8" />
 <text x="175.0" y="122.0" font-size="36" fill="#FFB84D" text-anchor="middle" font-weight="700">69</text>
-<text x="175.0" y="147.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">RSA server certificates</text>
+<text x="175.0" y="147.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">RSA server certificates</text>
 <rect x="322.0" y="76.0" width="256.0" height="86.0" fill="#0d1a26" rx="8" />
 <text x="450.0" y="122.0" font-size="36" fill="#00E5FF" text-anchor="middle" font-weight="700">46</text>
-<text x="450.0" y="147.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">ECDSA (elliptic curve) server certificates</text>
+<text x="450.0" y="147.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">elliptic curve server certificates</text>
 <rect x="597.0" y="76.0" width="256.0" height="86.0" fill="#0d1a26" rx="8" />
 <text x="725.0" y="122.0" font-size="36" fill="#FF6B6B" text-anchor="middle" font-weight="700">0</text>
-<text x="725.0" y="147.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">post-quantum certificate signatures</text>
-<text x="40.0" y="192.0" font-size="13" fill="#E8EEF5" text-anchor="start" font-weight="700">Server certificate key type by sector</text>
-<text x="238.0" y="222.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Communications &amp; Data</text>
+<text x="725.0" y="147.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">post-quantum certificates</text>
+<text x="40.0" y="192.0" font-size="15" fill="#E8EEF5" text-anchor="start" font-weight="700">Server certificate key type by sector</text>
+<text x="238.0" y="222.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Communications &amp; Data</text>
 <rect x="250.0" y="206.0" width="129.5" height="23.0" fill="#00E5FF" rx="0" />
-<text x="314.8" y="221.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
+<text x="314.8" y="221.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
 <rect x="379.5" y="206.0" width="203.5" height="23.0" fill="#FFB84D" rx="0" />
-<text x="481.2" y="221.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">11</text>
-<text x="591.0" y="222.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">7/18 ECDSA</text>
-<text x="238.0" y="256.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Defence</text>
+<text x="481.2" y="221.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">11</text>
+<text x="591.0" y="222.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">7/18 ECDSA</text>
+<text x="238.0" y="256.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Defence</text>
 <rect x="250.0" y="240.0" width="111.0" height="23.0" fill="#FFB84D" rx="0" />
-<text x="305.5" y="255.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">6</text>
-<text x="369.0" y="256.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">0/6 ECDSA</text>
-<text x="238.0" y="290.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Drinking Water &amp; Wastewater</text>
+<text x="305.5" y="255.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">6</text>
+<text x="369.0" y="256.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">0/6 ECDSA</text>
+<text x="238.0" y="290.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Drinking Water &amp; Wastewater</text>
 <rect x="250.0" y="274.0" width="55.5" height="23.0" fill="#00E5FF" rx="0" />
-<text x="277.8" y="289.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">3</text>
+<text x="277.8" y="289.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">3</text>
 <rect x="305.5" y="274.0" width="111.0" height="23.0" fill="#FFB84D" rx="0" />
-<text x="361.0" y="289.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">6</text>
-<text x="424.5" y="290.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">3/9 ECDSA</text>
-<text x="238.0" y="324.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Energy</text>
+<text x="361.0" y="289.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">6</text>
+<text x="424.5" y="290.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">3/9 ECDSA</text>
+<text x="238.0" y="324.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Energy</text>
 <rect x="250.0" y="308.0" width="259.0" height="23.0" fill="#00E5FF" rx="0" />
-<text x="379.5" y="323.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">14</text>
+<text x="379.5" y="323.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">14</text>
 <rect x="509.0" y="308.0" width="277.5" height="23.0" fill="#FFB84D" rx="0" />
-<text x="647.8" y="323.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">15</text>
-<text x="794.5" y="324.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">14/29 ECDSA</text>
-<text x="238.0" y="358.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Finance</text>
+<text x="647.8" y="323.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">15</text>
+<text x="794.5" y="324.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">14/29 ECDSA</text>
+<text x="238.0" y="358.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Finance</text>
 <rect x="250.0" y="342.0" width="129.5" height="23.0" fill="#00E5FF" rx="0" />
-<text x="314.8" y="357.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
+<text x="314.8" y="357.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
 <rect x="379.5" y="342.0" width="129.5" height="23.0" fill="#FFB84D" rx="0" />
-<text x="444.2" y="357.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
-<text x="517.0" y="358.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">7/14 ECDSA</text>
-<text x="238.0" y="392.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Health</text>
+<text x="444.2" y="357.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">7</text>
+<text x="517.0" y="358.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">7/14 ECDSA</text>
+<text x="238.0" y="392.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Health</text>
 <rect x="250.0" y="376.0" width="259.0" height="23.0" fill="#FFB84D" rx="0" />
-<text x="379.5" y="391.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">14</text>
-<text x="517.0" y="392.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">0/14 ECDSA</text>
-<text x="238.0" y="426.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Transport</text>
+<text x="379.5" y="391.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">14</text>
+<text x="517.0" y="392.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">0/14 ECDSA</text>
+<text x="238.0" y="426.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Transport</text>
 <rect x="250.0" y="410.0" width="277.5" height="23.0" fill="#00E5FF" rx="0" />
-<text x="388.8" y="425.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">15</text>
+<text x="388.8" y="425.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">15</text>
 <rect x="527.5" y="410.0" width="185.0" height="23.0" fill="#FFB84D" rx="0" />
-<text x="620.0" y="425.5" font-size="11" fill="#0B1218" text-anchor="middle" font-weight="700">10</text>
-<text x="720.5" y="426.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">15/25 ECDSA</text>
-<rect x="250.0" y="454.0" width="12.0" height="12.0" fill="#00E5FF" rx="0" />
-<text x="268.0" y="464.0" font-size="12" fill="#E8EEF5" text-anchor="start" font-weight="400">ECDSA P-256 / P-384</text>
-<rect x="417.6" y="454.0" width="12.0" height="12.0" fill="#FFB84D" rx="0" />
-<text x="435.6" y="464.0" font-size="12" fill="#E8EEF5" text-anchor="start" font-weight="400">RSA 2048 / 4096</text>
-<text x="450.0" y="492.0" font-size="12" fill="#9EADBD" text-anchor="middle" font-weight="400">Issuing CA keys: 71 RSA, 44 ECDSA. Both families are breakable by a large quantum computer running Shor's algorithm.</text>
+<text x="620.0" y="425.5" font-size="13.5" fill="#0B1218" text-anchor="middle" font-weight="700">10</text>
+<text x="720.5" y="426.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">15/25 ECDSA</text>
+<rect x="240.0" y="454.0" width="12.0" height="12.0" fill="#00E5FF" rx="0" />
+<text x="258.0" y="464.0" font-size="14" fill="#E8EEF5" text-anchor="start" font-weight="400">ECDSA P-256 / P-384</text>
+<rect x="427.6" y="454.0" width="12.0" height="12.0" fill="#FFB84D" rx="0" />
+<text x="445.6" y="464.0" font-size="14" fill="#E8EEF5" text-anchor="start" font-weight="400">RSA 2048 / 4096</text>
+<text x="450.0" y="492.0" font-size="14" fill="#9EADBD" text-anchor="middle" font-weight="400">Issuing CA keys: 71 RSA, 44 ECDSA. Both families are breakable by a large quantum computer running Shor's algorithm.</text>
 </svg>

@@ -1,6 +1,6 @@
 # Visual explainers: lattices and a cryptography timeline
 
-Five self-contained SVG files and the script that draws them. No JavaScript and no dependencies; they work in an
+Self-contained SVG files and the script that draws them. No JavaScript and no dependencies; they work in an
 ordinary `<img>` tag. The animations loop, and show a still frame to readers who ask their system to reduce motion.
 
 ```
@@ -48,3 +48,8 @@ The authors describe the algorithms as asymptotic and not practical for ML-KEM o
 A static, deliberately simplified timeline. Entries for late 2026 reflect public statements as at 9 December 2026.
 Claimed mathematical proofs are described as claimed; the weaknesses mentioned by OpenAI and Anthropic have not been
 published, so they cannot be independently checked.
+
+## `global-hybrid-share.svg`
+
+The global scan, July against December 2026, drawn for dark backgrounds. Figures are from the
+[qgrove](https://github.com/spinsphere/qgrove) results; "measured directly" is what that report calls edge-measurable.

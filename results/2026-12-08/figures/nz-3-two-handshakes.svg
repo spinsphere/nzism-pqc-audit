@@ -1,59 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="544" viewBox="0 0 900 544" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect x="0.0" y="0.0" width="900.0" height="544.0" fill="#0B1218" rx="0" />
 <text x="40.0" y="36.0" font-size="20" fill="#00E5FF" text-anchor="start" font-weight="700">How you ask changes the answer</text>
-<text x="40.0" y="58.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400">8 December 2026: same targets, same scanner code, one build setting changed</text>
+<text x="40.0" y="58.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="400">8 December 2026: same targets, same scanner code, one build setting changed</text>
 <rect x="250.0" y="82.0" width="1.0" height="396.0" fill="#1c3350" rx="0" />
-<text x="250.0" y="494.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">0%</text>
+<text x="250.0" y="494.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">0%</text>
 <rect x="380.0" y="82.0" width="1.0" height="396.0" fill="#1c3350" rx="0" />
-<text x="380.0" y="494.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">25%</text>
+<text x="380.0" y="494.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">25%</text>
 <rect x="510.0" y="82.0" width="1.0" height="396.0" fill="#1c3350" rx="0" />
-<text x="510.0" y="494.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">50%</text>
+<text x="510.0" y="494.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">50%</text>
 <rect x="640.0" y="82.0" width="1.0" height="396.0" fill="#1c3350" rx="0" />
-<text x="640.0" y="494.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">75%</text>
+<text x="640.0" y="494.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">75%</text>
 <rect x="770.0" y="82.0" width="1.0" height="396.0" fill="#1c3350" rx="0" />
-<text x="770.0" y="494.0" font-size="11" fill="#9EADBD" text-anchor="middle" font-weight="400">100%</text>
-<text x="238.0" y="111.0" font-size="13" fill="#E8EEF5" text-anchor="end" font-weight="700">All sectors</text>
+<text x="770.0" y="494.0" font-size="13.5" fill="#9EADBD" text-anchor="middle" font-weight="400">100%</text>
+<text x="238.0" y="111.0" font-size="15" fill="#E8EEF5" text-anchor="end" font-weight="700">All sectors</text>
 <rect x="250.0" y="88.0" width="352.7" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="610.7" y="101.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">68%  (78/115)</text>
+<text x="610.7" y="101.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">68%  (78/115)</text>
 <rect x="250.0" y="107.0" width="407.0" height="17.0" fill="#00E5FF" rx="0" />
-<text x="665.0" y="120.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">78%  (90/115)</text>
-<text x="238.0" y="160.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Communications &amp; Data</text>
+<text x="665.0" y="120.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">78%  (90/115)</text>
+<text x="238.0" y="160.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Communications &amp; Data</text>
 <rect x="250.0" y="137.0" width="288.9" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="546.9" y="150.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">56%  (10/18)</text>
+<text x="546.9" y="150.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">56%  (10/18)</text>
 <rect x="250.0" y="156.0" width="288.9" height="17.0" fill="#00E5FF" rx="0" />
-<text x="546.9" y="169.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">56%  (10/18)</text>
-<text x="238.0" y="209.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Defence</text>
+<text x="546.9" y="169.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">56%  (10/18)</text>
+<text x="238.0" y="209.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Defence</text>
 <rect x="250.0" y="186.0" width="433.3" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="691.3" y="199.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">83%  (5/6)</text>
+<text x="691.3" y="199.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">83%  (5/6)</text>
 <rect x="250.0" y="205.0" width="520.0" height="17.0" fill="#00E5FF" rx="0" />
-<text x="778.0" y="218.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">100%  (6/6)</text>
-<text x="238.0" y="258.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Drinking Water &amp; Wastewater</text>
+<text x="778.0" y="218.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">100%  (6/6)</text>
+<text x="238.0" y="258.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Drinking Water &amp; Wastewater</text>
 <rect x="250.0" y="235.0" width="346.7" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="604.7" y="248.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">67%  (6/9)</text>
+<text x="604.7" y="248.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">67%  (6/9)</text>
 <rect x="250.0" y="254.0" width="346.7" height="17.0" fill="#00E5FF" rx="0" />
-<text x="604.7" y="267.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">67%  (6/9)</text>
-<text x="238.0" y="307.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Energy</text>
+<text x="604.7" y="267.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">67%  (6/9)</text>
+<text x="238.0" y="307.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Energy</text>
 <rect x="250.0" y="284.0" width="430.3" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="688.3" y="297.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">83%  (24/29)</text>
+<text x="688.3" y="297.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">83%  (24/29)</text>
 <rect x="250.0" y="303.0" width="448.3" height="17.0" fill="#00E5FF" rx="0" />
-<text x="706.3" y="316.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">86%  (25/29)</text>
-<text x="238.0" y="356.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Finance</text>
+<text x="706.3" y="316.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">86%  (25/29)</text>
+<text x="238.0" y="356.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Finance</text>
 <rect x="250.0" y="333.0" width="260.0" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="518.0" y="346.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">50%  (7/14)</text>
+<text x="518.0" y="346.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">50%  (7/14)</text>
 <rect x="250.0" y="352.0" width="520.0" height="17.0" fill="#00E5FF" rx="0" />
-<text x="778.0" y="365.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">100%  (14/14)</text>
-<text x="238.0" y="405.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Health</text>
+<text x="778.0" y="365.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">100%  (14/14)</text>
+<text x="238.0" y="405.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Health</text>
 <rect x="250.0" y="382.0" width="408.6" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="666.6" y="395.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">79%  (11/14)</text>
+<text x="666.6" y="395.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">79%  (11/14)</text>
 <rect x="250.0" y="401.0" width="408.6" height="17.0" fill="#00E5FF" rx="0" />
-<text x="666.6" y="414.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">79%  (11/14)</text>
-<text x="238.0" y="454.0" font-size="12" fill="#E8EEF5" text-anchor="end" font-weight="400">Transport</text>
+<text x="666.6" y="414.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">79%  (11/14)</text>
+<text x="238.0" y="454.0" font-size="14" fill="#E8EEF5" text-anchor="end" font-weight="400">Transport</text>
 <rect x="250.0" y="431.0" width="312.0" height="17.0" fill="#5b6b7d" rx="0" />
-<text x="570.0" y="444.0" font-size="11" fill="#9EADBD" text-anchor="start" font-weight="400">60%  (15/25)</text>
+<text x="570.0" y="444.0" font-size="13.5" fill="#9EADBD" text-anchor="start" font-weight="400">60%  (15/25)</text>
 <rect x="250.0" y="450.0" width="374.4" height="17.0" fill="#00E5FF" rx="0" />
-<text x="632.4" y="463.0" font-size="11" fill="#E8EEF5" text-anchor="start" font-weight="400">72%  (18/25)</text>
-<rect x="150.0" y="514.0" width="12.0" height="12.0" fill="#5b6b7d" rx="0" />
-<text x="168.0" y="524.0" font-size="12" fill="#E8EEF5" text-anchor="start" font-weight="400">Scanner method (X25519 key share sent first)</text>
-<rect x="477.6" y="514.0" width="12.0" height="12.0" fill="#00E5FF" rx="0" />
-<text x="495.6" y="524.0" font-size="12" fill="#E8EEF5" text-anchor="start" font-weight="400">Browser-like (ML-KEM hybrid offered first)</text>
+<text x="632.4" y="463.0" font-size="13.5" fill="#E8EEF5" text-anchor="start" font-weight="400">72%  (18/25)</text>
+<rect x="140.0" y="514.0" width="12.0" height="12.0" fill="#5b6b7d" rx="0" />
+<text x="158.0" y="524.0" font-size="14" fill="#E8EEF5" text-anchor="start" font-weight="400">Scanner method (X25519 key share sent first)</text>
+<rect x="487.6" y="514.0" width="12.0" height="12.0" fill="#00E5FF" rx="0" />
+<text x="505.6" y="524.0" font-size="14" fill="#E8EEF5" text-anchor="start" font-weight="400">Browser-like (ML-KEM hybrid offered first)</text>
 </svg>

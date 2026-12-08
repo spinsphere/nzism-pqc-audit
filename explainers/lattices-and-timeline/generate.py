@@ -266,5 +266,29 @@ def timeline():
            + "\n".join(body) + "\n</svg>\n")
     open(os.path.join(OUT, "cryptography-timeline.svg"), "w").write(svg)
 
-for f in (lattice_basics, mlkem, mldsa, structure, timeline):
+# ---------------------------------------------------------------- global scan, July against December (static)
+def global_share():
+    rows = [("All domains measured", "", 61.6, 73.6),
+            ("Same domains, both runs", "74,819 domains", 61.9, 74.4),
+            ("Measured directly", "mostly excludes Cloudflare-fronted", 35.4, 55.7),
+            ("Measured directly, same domains", "43,024 domains", 36.1, 56.1)]
+    W, H, x0, unit = 720, 520, 40, 7.2
+    body = [R(0, 0, W, H, BG, 10), T(30, 42, "Hybrid post-quantum key exchange", 25, CYAN, "start", 700),
+            T(30, 70, "Share of TLS 1.3 endpoints, July and December 2026", 17, SILVER, "start")]
+    for i, (name, note, jul, dec) in enumerate(rows):
+        y = 100 + i * 98
+        body.append(T(x0, y + 8, name, 18, WHITE, "start", 700))
+        if note:
+            body.append(T(W - 30, y + 8, note, 15, SILVER, "end"))
+        for k, (label, value, colour) in enumerate((("Jul", jul, DIM), ("Dec", dec, CYAN))):
+            yy = y + 18 + k * 30
+            body += [R(x0, yy, value * unit, 26, colour, 3),
+                     T(x0 + value * unit + 10, yy + 19, f"{label}  {value}%", 17, WHITE if k else SILVER, "start", 700)]
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+           f'font-family="{FONT}" role="img">\n<title>Hybrid post-quantum key exchange, July and December 2026</title>\n'
+           + "\n".join(body) + T(30, 502, "116,589-domain list, scanned from Cloudflare's network with a local fill for the rest.", 14, SILVER, "start")
+           + "\n</svg>\n")
+    open(os.path.join(OUT, "global-hybrid-share.svg"), "w").write(svg)
+
+for f in (lattice_basics, mlkem, mldsa, structure, timeline, global_share):
     f()
