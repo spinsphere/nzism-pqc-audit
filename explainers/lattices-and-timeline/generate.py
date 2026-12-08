@@ -290,5 +290,26 @@ def global_share():
            + "\n</svg>\n")
     open(os.path.join(OUT, "global-hybrid-share.svg"), "w").write(svg)
 
-for f in (lattice_basics, mlkem, mldsa, structure, timeline, global_share):
+# ---------------------------------------------------------------- five gates for harvest now, decrypt later (static)
+def five_gates():
+    gates = [("1. Can they get at it?", "Needs a tap or a court order."),
+             ("2. Can they afford to keep it?", "The volumes force them to choose."),
+             ("3. Will it actually decrypt?", "Modern sessions: one quantum job each."),
+             ("4. Is it still worth anything?", "Most of the crop rots."),
+             ("5. Would anyone bother?", "Only where the value lasts.")]
+    W, H = 720, 560
+    body = [R(0, 0, W, H, BG, 10), T(30, 42, "Five gates every harvested byte must pass", 25, CYAN, "start", 700),
+            R(30, 66, 660, 40, GRID, 6), T(360, 92, "Encrypted traffic", 18, WHITE, weight=700)]
+    for i, (q, note) in enumerate(gates):
+        w, y = 620 - i * 52, 120 + i * 74
+        body += [R(360 - w / 2, y, w, 62, PANEL, 6, f'stroke="{AMBER if i < 4 else GREEN}" stroke-width="2"'),
+                 T(360, y + 26, q, 19, WHITE, weight=700), T(360, y + 49, note, 15, SILVER)]
+    body += [T(360, 512, "What is left: small piles that still matter decades later", 17, GREEN, weight=700),
+             T(360, 540, "From Kaysec, Quantum Springtime (August 2026)", 14, SILVER)]
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+           f'font-family="{FONT}" role="img">\n<title>Five gates for harvest now, decrypt later</title>\n'
+           + "\n".join(body) + "\n</svg>\n")
+    open(os.path.join(OUT, "hndl-five-gates.svg"), "w").write(svg)
+
+for f in (lattice_basics, mlkem, mldsa, structure, timeline, global_share, five_gates):
     f()

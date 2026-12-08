@@ -53,3 +53,9 @@ published, so they cannot be independently checked.
 
 The global scan, July against December 2026, drawn for dark backgrounds. Figures are from the
 [qgrove](https://github.com/spinsphere/qgrove) results; "measured directly" is what that report calls edge-measurable.
+
+## `hndl-five-gates.svg`
+
+"Harvest now, decrypt later" as a sequence of five tests: access, storage, decryptability, shelf life and motive.
+Redrawn for dark backgrounds from the Kaysec article
+[Quantum Springtime](https://kaysec.spinsphere.xyz/quantum-springtime-harvest-now-decrypt-later-a-look-into-how-whos-actually-farming-your-encrypted-data/).
