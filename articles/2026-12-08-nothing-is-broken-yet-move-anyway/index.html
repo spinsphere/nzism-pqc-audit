@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nothing is broken yet. Move anyway. | Kaysec (archived)</title><link rel="canonical" href="https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/">
+<style>body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:17px/1.6 Georgia,serif;color:#222}img,svg{max-width:100%;height:auto}
+figure{margin:1.5rem 0}figcaption{font-size:.9em;color:#555}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.3rem .5rem}
+h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-left:1rem;color:#444}</style></head>
+<body><header><p><p><em>Archived copy of <a href="https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/">https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/</a>, published by Kaysec on 2026-12-08. Snapshot taken 2026-12-10. The live page is the canonical version.</em></p></p><h1>Nothing is broken yet. Move anyway.</h1></header>
+<article><div class="entry-content">
+				    
+<p class="wp-block-paragraph"><em>In a fortnight, the internet heard that AI had solved the most famous problem in mathematics, broken RSA and proved P = NP. Some of that was claimed, some was garbled, and one part is serious enough that governments changed their tone. Here is what happened in plain language, what the new lattice mathematics does and doesn&#8217;t do to post-quantum cryptography, and what we found when we rescanned New Zealand&#8217;s critical infrastructure, including where our own earlier numbers were wrong.</em></p>
+
+
+
+<h2 class="wp-block-heading">The short version</h2>
+
+
+
+<ul class="wp-block-list">
+<li><strong>No public break of RSA or elliptic curves has been shown.</strong> But the US government says AI companies have disclosed discoveries that affect some cryptography in use today. The algorithms have not been named.</li>
+
+
+
+<li><strong>The headline post-quantum result is theoretical.</strong> It is a quantum attack on the kind of mathematics behind ML-KEM and ML-DSA, and it is not practical against either standard.</li>
+
+
+
+<li><strong>New Zealand&#8217;s National Cyber Security Centre (NCSC) is not advising urgent action,</strong> and is advising preparation.</li>
+
+
+
+<li><strong>Our December rescan found real progress:</strong> hybrid post-quantum key exchange on 67.8% of critical infrastructure front doors, up from 52.2% in June, and 78.3% when asked the way a current browser asks.</li>
+
+
+
+<li><strong>We got some things wrong in April and June.</strong> The corrections are below.</li>
+
+
+
+<li><strong>Don&#8217;t picture everything you&#8217;ve ever sent being read.</strong> As we argued in <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">Quantum Springtime</a>, recorded-traffic risk is real but narrow.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Two thousand years in one picture</h2>
+
+
+
+<p class="wp-block-paragraph">Cryptography is the history of people finding a puzzle that is easy for friends and hard for everyone else, until somebody gets better at the puzzle.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><div style="overflow-x:auto"><a href="assets/cryptography-timeline.svg"><img class="" src="assets/cryptography-timeline.svg" alt="Timeline of cryptography from the Caesar cipher to the 2030 and 2035 retirement dates for RSA and elliptic curves" style="display:block;width:100%;height:auto;min-width:560px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">A simplified timeline. Hollow circles are dates still ahead. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">What actually happened</h2>
+
+
+
+<h3 class="wp-block-heading">First, the mathematics</h3>
+
+
+
+<p class="wp-block-paragraph">Through the second half of 2026, OpenAI and Anthropic released a run of results produced by their AI models. Many came with proofs written in Lean (a language in which a computer checks each logical step). A computer check is strong evidence that a proof follows from its stated assumptions. It is not the same as mathematicians having understood and accepted it.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>26 October:</strong> both labs <a href="https://github.com/anthropics/formal-math">claimed to refute the Exponential Time Hypothesis</a>, a long-held assumption about how slow certain logic puzzles must be (<a href="https://github.com/openai/math/blob/main/history.md">OpenAI&#8217;s log</a>). The new methods are faster than expected, and still nowhere near fast.</li>
+
+
+
+<li><strong>20 November:</strong> an Anthropic mathematician, Levent Alpöge, <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/">announced a proof of the Riemann Hypothesis</a>, found with Claude. Independent researchers re-ran the machine check. The hypothesis is about how prime numbers are spread out, and primes sound like RSA, but proving it hands nobody a way to break a key.</li>
+
+
+
+<li><strong>23 November:</strong> both labs posted proofs that <strong>VP is not VNP</strong>, a question about which algebraic formulas can be computed efficiently. It is a cousin of the famous P versus NP problem, not the same thing. Anthropic&#8217;s own notes say it <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">does not settle P vs NP</a>.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>P versus NP</strong> asks whether every puzzle whose answer is quick to check is also quick to solve. Most experts believe not. If someone proved otherwise, with a practical method, RSA, elliptic curves <em>and</em> post-quantum cryptography would all be in trouble. Nobody has.</p>
+
+
+
+<h3 class="wp-block-heading">Then the telephone game</h3>
+
+
+
+<p class="wp-block-paragraph">Somewhere between &#8220;VP is not VNP&#8221; and social media, the ≠ became an =. On 25 November the computer scientist Scott Aaronson wrote that he was <a href="https://scottaaronson.blog/?p=10379">&#8220;virtually certain, from multiple reliable sources&#8221;</a> that AI labs were sitting on cryptography &#8220;bombshells&#8221;, while saying he was much less sure what they were. Over the following days the story grew into claims that RSA-2048 had been broken, <a href="https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm">reported by RNZ on 1 December</a> as rumour, with Elon Musk saying he had heard it from a few people. Anastasia Marchenkova&#8217;s <a href="https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved">&#8220;Eight Days of Telephone&#8221;</a> traces how the whole thing mutated.</p>
+
+
+
+<p class="wp-block-paragraph">The best detail: someone published a cryptographic fingerprint of a forthcoming paper&#8217;s title, to prove they knew it without revealing it. Others <a href="https://scottaaronson.blog/?p=10405">recovered the title by guessing</a>, with AI help. A secret, however long, is only as safe as it is hard to guess.</p>
+
+
+
+<h3 class="wp-block-heading">The blog that lit the fuse</h3>
+
+
+
+<p class="wp-block-paragraph"><a href="https://scottaaronson.blog/?p=10405">Scott Aaronson&#8217;s blog</a> became the place people refreshed. Two days after the &#8220;bombshells&#8221; post, he wrote that the coming theoretical breakthrough <a href="https://scottaaronson.blog/?p=10387">&#8220;will not lead to imminent danger for any currently deployed cryptosystems&#8221;</a>. That travelled less far. He took a great deal of criticism for feeding the rumours, and answered it on 30 November: &#8220;My crime was basically that I refused to lie when asked directly about the subject by commenters on this blog&#8221;. He also said he regretted that working in an information void had caused him to miss key technical points.</p>
+
+
+
+<p class="wp-block-paragraph">His complaint deserves a hearing. A result shared with a circle of experts for weeks, while the public gets hints, invites exactly this. His suggestion: publish everything at once, or tell almost nobody. By 2 December he had a name for the episode, the <a href="https://scottaaronson.blog/?p=10425">&#8220;quasi-cryptocalypse&#8221;</a>.</p>
+
+
+
+<h3 class="wp-block-heading">Enter the review group</h3>
+
+
+
+<p class="wp-block-paragraph">On 29 November a bare new website appeared: the <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG), 21 academic and industry cryptographers who say they aim to &#8220;review and help navigate cryptanalytic advances&#8221;, advising on how to disclose a break, tell those affected and plan for resilience. Members serve in a personal capacity and include Dan Boneh, Matthew Green, Nadia Heninger, Chris Peikert and Vinod Vaikuntanathan. An Anthropic security engineer (not a member) <a href="https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved">shared the link</a> with no context, and many readers took a group for handling cryptographic breaks as proof that one had happened. It had not. Anthropic had <a href="https://cirg.org/statements/1/">briefed several of its members on 16 November</a> about the lattice work, and the group published its assessment the day the paper came out.</p>
+
+
+
+<h3 class="wp-block-heading">Then the grown-ups spoke</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>30 November:</strong> Anthropic published its lattice papers (more below). The first thing to surface from the rumours was real mathematics with no practical effect on deployed systems.</li>
+
+
+
+<li><strong>2 December:</strong> the US Office of the National Cyber Director, NSA and CISA <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">said</a> AI companies had &#8220;disclosed discoveries that impact the security of some cryptography currently in use&#8221;, and assessed that these &#8220;do not present an immediate and widespread threat&#8221;. The NSA separately urged owners of US national security systems to move to post-quantum cryptography immediately.</li>
+
+
+
+<li><strong>3 and 4 December:</strong> Australia&#8217;s ASD <a href="https://www.cyberdaily.au/security/14537-cyber-agencies-and-big-tech-agree-the-time-for-post-quantum-cryptography-is-now">urged action now</a>, and New Zealand&#8217;s NCSC <a href="https://www.ncsc.govt.nz/protect-your-organisation/preparing-for-post-quantum-cryptography/">published guidance</a>.</li>
+
+
+
+<li><strong>5 December:</strong> OpenAI and Anthropic <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">jointly confirmed</a> that they had each found weaknesses &#8220;in the underlying mathematics&#8221; of some internet cryptography. They say NIST&#8217;s post-quantum standards are not affected, the weaknesses are unrelated to the lattice papers, and they are not publishing their methods.</li>
+
+
+
+<li><strong>6 December:</strong> Reuters <a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html">reported, citing unnamed sources</a>, that the NSA is weighing restrictions on AI cryptography research and that labs had paused it.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Which cryptography? Officially, nobody has said. Several experts suspect 256-bit elliptic curves, the family behind much of today&#8217;s web security, and Bruce Schneier has written that <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">a reliable source told him P-256 &#8220;was broken&#8221;</a>, adding that he had no details and that to a cryptographer &#8220;broken&#8221; does not mean what it means to most people: weaker than expected, not necessarily exploitable. Treat that as unconfirmed. There was also a rumour that OpenAI had proved that ordinary computers can efficiently do anything quantum computers can; <a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">OpenAI researchers denied it</a>.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>What you rely on</th><th>Where it stood on 9 December</th></tr></thead><tbody><tr><td>RSA</td><td>No public break. Still falls to a large future quantum computer.</td></tr><tr><td>Elliptic curves (ECDH, ECDSA, Ed25519, X25519)</td><td>The area of most speculation. No official confirmation. Also falls to a large quantum computer.</td></tr><tr><td>ML-KEM and ML-DSA</td><td>Theoretical advances published against their family of mathematics. Nothing practical against the standards.</td></tr><tr><td>SLH-DSA (hash-based signatures), AES, SHA-2</td><td>Nothing published that affects deployed versions.</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">The part that touches post-quantum</h2>
+
+
+
+<p class="wp-block-paragraph">NIST&#8217;s two main replacements, <strong>ML-KEM</strong> (for agreeing keys) and <strong>ML-DSA</strong> (for signatures), are built on <strong>lattices</strong>: regular grids of points, in hundreds of dimensions. You don&#8217;t need the algebra to get the idea. Four pictures will do. Each loops.</p>
+
+
+
+<h3 class="wp-block-heading">1. The puzzle</h3>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/lattice-1-closest-point.svg" alt="Animation: two pairs of arrows generate the same grid; finding the closest point is easy with short arrows and misleading with long skewed ones" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">The same grid can be described by helpful arrows or unhelpful ones. A hidden shortcut like this is the intuition behind a private key; the real ML-KEM secret is a set of small numbers.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">2. Hiding a message (ML-KEM)</h3>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/lattice-2-ml-kem.svg" alt="Animation: a bit on a circular number line is masked, then unmasked with the private key and read despite a little noise" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">ML-KEM adds deliberate noise. With the private key the noise stays small enough to ignore; without it, the result looks random.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">3. Signing without leaking (ML-DSA)</h3>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/lattice-3-ml-dsa.svg" alt="Animation: random points shifted by a secret; only those inside a central box are published, so the secret does not show" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">ML-DSA throws away any attempt that would hint at the key, and tries again. This picture is simplified: the real checks are in many dimensions.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">4. The shortcut, and the catch</h3>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/lattice-4-structure.svg" alt="Animation: one arrow turned a quarter turn gives a second; the grid they make maps onto itself when rotated" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">These lattices are <strong>structured</strong>: a few stored arrows generate the rest. That is why keys are around a kilobyte or two instead of vastly larger.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">What the November paper does</h3>
+
+
+
+<p class="wp-block-paragraph">The paper is titled, with admirable candour, <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"><em>Galactic quasi-polynomial quantum algorithms for integral and module lattices</em></a>. Translated:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Quantum:</strong> it needs a large quantum computer. It does nothing for an attacker with ordinary ones.</li>
+
+
+
+<li><strong>Quasi-polynomial:</strong> as the structured pieces get bigger, the work grows far more slowly than the exponential growth everyone assumed, though faster than a truly efficient (polynomial) method. That is a big theoretical step.</li>
+
+
+
+<li><strong>Module lattices over power-of-two cyclotomic rings:</strong> the structured family in picture 4, which is the family ML-KEM and ML-DSA use.</li>
+
+
+
+<li><strong>Galactic:</strong> the advantage only appears at sizes nobody will ever use. The authors say the algorithms &#8220;are not practical for the parameter sets of ML-KEM and ML-DSA&#8221;.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://cirg.org/statements/1/">review group&#8217;s assessment</a> agrees, and adds the scale: even 2<sup>1000</sup> quantum operations (a number about 300 digits long) would fall far short of what the attack needs against the smallest versions. It also notes that the speed-up applies as the structured pieces grow, while ML-KEM and ML-DSA get stronger by using more pieces of a fixed size. The UK&#8217;s NCSC says the work <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">does not threaten the deployed standards</a>.</p>
+
+
+
+<p class="wp-block-paragraph">It is still not nothing. Aaronson, for one, wrote that he is <a href="https://scottaaronson.blog/?p=10405">&#8220;deeply uncomfortable with any cryptosystem whose security rests only on constant factors&#8221;</a>, because very large constants are often later reduced. The same review notes separate, slightly faster-than-before <em>ordinary-computer</em> attacks on structured lattices that build on OpenAI&#8217;s 3-SAT result; these are theoretical too. The group says it is reasonable to expect the attack to be improved, and recommends carrying on with the migration, choosing the highest security level each application can support, combining schemes that rest on different mathematics, and building systems whose algorithms can be swapped. Delaying would only prolong reliance on RSA and elliptic curves, which need far less to break.</p>
+
+
+
+<p class="wp-block-paragraph">We have been here in a smaller way: in July, <a href="https://kaysec.spinsphere.xyz/a-candidate-falls-what-claude-found-in-hawk/">AI-assisted analysis weakened HAWK</a>, a lattice signature candidate nobody had deployed, and it was withdrawn. The lesson then and now is <strong>crypto-agility</strong> (the ability to change algorithms without rebuilding the system).</p>
+
+
+
+<h2 class="wp-block-heading">Keep it in proportion: harvest now, decrypt later</h2>
+
+
+
+<p class="wp-block-paragraph">Behind most of the urgency sits one phrase: <strong>harvest now, decrypt later</strong> (HNDL), recording encrypted traffic today to read once the machine, or the mathematics, allows. In August we tested that claim rather than repeating it, in <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html"><strong>Quantum Springtime</strong></a>. The conclusion: &#8220;The threat is real but narrow.&#8221; If you read one other thing alongside this, read that.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/hndl-five-gates.svg" alt="Five gates: access, storage, decryptability, shelf life and motive" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Every recorded byte has to get through all five. From <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">Quantum Springtime</a>.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">An eavesdropper has to reach the traffic, afford to keep it, spend a separate quantum computation on each modern session, find the contents still worth something years later, and care enough to bother. For much of the internet the threat dies on storage cost or shelf life. What survives is the smaller pile that still matters in decades: diplomatic and defence material, biometric and genomic data, and other long-lived secrets. The same article points to a quieter problem, encrypted data already sitting in somebody else&#8217;s store, which no new handshake protects.</p>
+
+
+
+<p class="wp-block-paragraph">One caveat that August could not include: that analysis assumed a quantum computer was the thing worth waiting for. If any of the undisclosed weaknesses turns out to be practical on ordinary computers, the third gate gets easier. Nobody outside the labs and governments can say today, and the other four gates still stand.</p>
+
+
+
+<h2 class="wp-block-heading">The NZ read</h2>
+
+
+
+<h3 class="wp-block-heading">What New Zealand is saying</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>NCSC, 4 December.</strong> &#8220;At this stage, we are <a href="https://www.ncsc.govt.nz/news/preparing-for-post-quantum-cryptography/">not advising organisations to take urgent action</a> or responding to an immediate threat.&#8221; Its <a href="https://www.ncsc.govt.nz/protect-your-organisation/preparing-for-post-quantum-cryptography/">guidance</a> is concrete: name a post-quantum lead, treat it as an organisational risk, inventory your cryptography and improve agility. It singles out organisations that hold high-value information or run critical systems. <a href="https://www.reseller.co.nz/article/4257106/ncsc-nz-doubles-down-on-post-quantum-cryptography-transition.html">Reseller News</a> covered it on 7 December.</li>
+
+
+
+<li><strong>The government strategy</strong> already names the risk. The <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf">Cyber Security Strategy 2026–30</a> warns quantum computing could turn &#8220;today&#8217;s secure communications into tomorrow&#8217;s open books&#8221;, and the <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-action-plan-2026-27.pdf">action plan</a> gives the NCSC a task on quantum-resistant cryptographic material.</li>
+
+
+
+<li><strong>The critical infrastructure proposals</strong> published alongside them <a href="https://www.dpmc.govt.nz/sites/default/files/2026-03/nz-cyber-security-discussion-doc-feb-2026-v2.pdf">do not mention cryptography</a>. We <a href="https://kaysec.spinsphere.xyz/we-submitted-to-the-dpmc-critical-infrastructure-consultation-heres-what-we-said/">said so in our submission</a>, and nothing since has changed our view.</li>
+
+
+
+<li><strong>Readiness was already a concern.</strong> In May, <a href="https://www.rnz.co.nz/news/political/594378/government-told-to-prepare-for-quantum-computers-able-to-break-encryption">RNZ reported</a> a 2025 government security report finding agencies were not giving cyber security and emerging technology enough time or money, and the NCSC saying it was widening the approved algorithm list to include post-quantum ones.</li>
+
+
+
+<li><strong>There is still <a href="https://kaysec.spinsphere.xyz/does-new-zealand-have-a-post-quantum-deadline/">no New Zealand deadline</a>.</strong> <a href="https://kaysec.spinsphere.xyz/what-is-nzism-2-4/">NZISM section 2.4</a> asks agencies to prepare. Australia is aiming at 2030, the UK wants high-priority systems migrated by 2031, and <a href="https://kaysec.spinsphere.xyz/nist-ir-8547-is-final-2030-is-now-a-date-not-a-mood/">NIST&#8217;s final roadmap</a> deprecates RSA and elliptic curves after 2030. Germany&#8217;s financial regulator now <a href="https://quantumzeitgeist.com/bafin-banks-need-action-cryptography/">expects a migration roadmap by mid-2027</a> from the firms it supervises.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The sensible reading of &#8220;no urgent action&#8221; is <em>do not panic-replace things</em>. It is not <em>do nothing</em>. The work that takes years (finding your cryptography) is the same whether the next surprise is quantum, mathematical or a browser deadline. We <a href="https://kaysec.spinsphere.xyz/stop-counting-qubits-start-counting-board-meetings/">argued last month</a> for counting board meetings rather than qubits. There are now fewer comfortable ones left.</p>
+
+
+
+<h3 class="wp-block-heading">What our December rescan found</h3>
+
+
+
+<p class="wp-block-paragraph">On 8 December we rescanned the same 118 critical infrastructure targets as in <a href="https://kaysec.spinsphere.xyz/seven-weeks-later-nz-critical-infrastructure-pqc-the-june-2026-update/">June</a>, with the same scanner. <strong>PQC</strong> below means one thing: the server completed a hybrid key exchange (<code>X25519MLKEM768</code>, classical and post-quantum together). That protects recorded traffic against <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">harvest now, decrypt later</a>. It says nothing about certificates, internal systems or stored data.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:900px"><div style="overflow-x:auto"><a href="assets/nz-1-june-december.svg"><img class="" src="assets/nz-1-june-december.svg" alt="June to December 2026: PQC rose from 52.2 to 67.8 per cent; TLS 1.3 unchanged at 92.2 per cent" style="display:block;width:100%;height:auto;min-width:680px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Like-for-like. Eighteen targets gained post-quantum key exchange and none lost it. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<ul class="wp-block-list">
+<li><strong>The gains are concentrated:</strong> Energy (+10), Transport (+5) and Drinking Water and Wastewater (+3). The other four sectors did not move on this measure.</li>
+
+
+
+<li><strong>Platforms did much of it.</strong> Five of the 18 came with a move behind a content delivery network (CDN). Seven of the other 13 sit with a single New Zealand hosting provider.</li>
+
+
+
+<li><strong>TLS 1.3 has not moved all year.</strong> The same nine targets are limited to TLS 1.2, which cannot do post-quantum key exchange at all.</li>
+</ul>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:900px"><div style="overflow-x:auto"><a href="assets/nz-2-sectors.svg"><img class="" src="assets/nz-2-sectors.svg" alt="PQC by sector, June against December" style="display:block;width:100%;height:auto;min-width:680px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">By sector. Our scanner method, which under-counts; see the next chart. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">How you ask changes the answer</h3>
+
+
+
+<p class="wp-block-paragraph">Our scanner offered the classical option first. Many servers simply accept the first thing offered, and we recorded them as having no post-quantum support. Current browsers lead with the hybrid. Asked that way, the same targets on the same day gave <strong>78.3%</strong> (90 of 115), and Finance went from 50% to 100%. Compare 67.8% with June; use 78.3% to describe today. We have no browser-like figure for June, so there is no valid change to quote for it.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:900px"><div style="overflow-x:auto"><a href="assets/nz-3-two-handshakes.svg"><img class="" src="assets/nz-3-two-handshakes.svg" alt="December results by sector with the scanner method and a browser-like handshake" style="display:block;width:100%;height:auto;min-width:680px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Both are real measurements of different things. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">The certificates have not started</h3>
+
+
+
+<p class="wp-block-paragraph">None of the certificates we saw is post-quantum: 69 targets presented RSA server certificates and 46 elliptic curve ones. That is expected, since publicly trusted post-quantum certificates are not generally available, and <a href="https://kaysec.spinsphere.xyz/the-10-kb-and-40-kb-cliffs-pqc-certificate-bloat-as-a-network-problem/">they bring their own problems</a>.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:900px"><div style="overflow-x:auto"><a href="assets/nz-4-certificates.svg"><img class="" src="assets/nz-4-certificates.svg" alt="Certificate key types: 69 RSA, 46 elliptic curve, no post-quantum" style="display:block;width:100%;height:auto;min-width:680px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Authentication is still entirely classical. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>One date to act on.</strong> Chrome plans to <a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o">stop trusting certificate chains containing a P-256 certificate-authority key</a> from <strong>15 March 2027</strong>. On 8 December, at least 26 of the 115 targets were using a certificate issued by a P-256 authority. This does not mean those sites will break: most certificates are replaced well before then. It does mean someone should check that the replacement comes from a different chain.</p>
+
+
+
+<h3 class="wp-block-heading">Corrections to our earlier reports</h3>
+
+
+
+<p class="wp-block-paragraph">We rechecked our own work while rescanning. The headline counts in <a href="https://kaysec.spinsphere.xyz/nz-critical-infrastructure-post-quantum-security-readiness-assessment/">April</a> and <a href="https://kaysec.spinsphere.xyz/seven-weeks-later-nz-critical-infrastructure-pqc-the-june-2026-update/">June</a> reproduce from the raw data. Some of what we said they meant does not hold.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>What we said or implied</th><th>What the data supports</th></tr></thead><tbody><tr><td>Fastly-fronted targets had none</td><td>Wrong. Three of four negotiate it when it is offered first.</td></tr><tr><td>Half of finance lacked it</td><td>In December all 14 negotiate it browser-like. Our method could not see this.</td></tr><tr><td>Results with no CDN detected were organisations running their own post-quantum TLS</td><td>Not established. Many end on third-party networks or platforms.</td></tr><tr><td>Health entities had revealed self-hosted capability in June</td><td>Eleven results are one shared redirect service: one configuration counted eleven times.</td></tr><tr><td>The scanner connects as a browser would</td><td>It offers the same options in a different order, and the order matters.</td></tr><tr><td>Which named organisations did or did not run their own post-quantum TLS, including banks and telcos</td><td>Unreliable. Please don&#8217;t rely on any of those lists or comparisons.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Our <a href="https://kaysec.spinsphere.xyz/we-submitted-to-the-dpmc-critical-infrastructure-consultation-heres-what-we-said/">April DPMC submission</a> drew on the same method, so these caveats apply to its figures too. Several of our posts between May and November repeated these claims; please disregard them there as well. This update has no honour roll, and we report sectors rather than organisations. There are also three smaller errors in the June report: 16 of 17 Imperva-fronted targets were described as health, where the April data shows 12; a total of 60 was shown as 51.7% rather than 52.2%; and some TLS 1.3 key exchange results were labelled TLS 1.2.</p>
+
+
+
+<h3 class="wp-block-heading">The wider web</h3>
+
+
+
+<p class="wp-block-paragraph">We also repeated our July survey of 116,589 domains from Cloudflare&#8217;s network. Hybrid post-quantum key exchange rose from 61.6% to <strong>73.6%</strong> of TLS 1.3 endpoints. Excluding the sites we cannot measure that way (mostly those behind Cloudflare, nearly all already hybrid), it rose from 35.4% to <strong>55.7%</strong>. Large platforms account for much of it. (These July figures count each domain once, so they differ slightly from the 61.1% and 35.5% we quoted earlier.) We saw no post-quantum certificates anywhere.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:900px"><div style="overflow-x:auto"><a href="assets/global-hybrid-share.svg"><img class="" src="assets/global-hybrid-share.svg" alt="Hybrid post-quantum key exchange July against December 2026 across 116,589 domains" style="display:block;width:100%;height:auto;min-width:680px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">A different target list and method from the New Zealand scan, so don&#8217;t compare the two directly. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Two other recent studies point the same way. A <a href="https://quantumzeitgeist.com/cdn-providers-post-quantum-key-exchange/">UK scan by the encryption vendor DuoKey</a> on 27 November reported ML-KEM at 96% behind large content delivery networks and 31% elsewhere. And email lags the web: a <a href="https://arxiv.org/abs/2612.10319">December preprint scanning mail servers</a> found support up more than fivefold in 2026, yet still under 9% of TLS 1.3 mail endpoints, and that what the sender offers first matters there too. Their research, not ours.</p>
+
+
+
+<h2 class="wp-block-heading">What to do before the next headline</h2>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Appoint someone.</strong> The NCSC&#8217;s first recommendation, and the cheapest.</li>
+
+
+
+<li><strong>Turn on hybrid key exchange, and test it yourself</strong> with a current client. Move TLS 1.2-only services first.</li>
+
+
+
+<li><strong>Check your certificate chains</strong> against Chrome&#8217;s March 2027 change.</li>
+
+
+
+<li><strong>Inventory what uses public-key cryptography,</strong> including VPNs, SSH, email, code signing, identity and machine-to-machine links. Our scans see none of these.</li>
+
+
+
+<li><strong>Ask suppliers for dates in writing,</strong> and whether they can change algorithms, not just which ones they use now.</li>
+
+
+
+<li><strong>Start with long-lived data.</strong> Work out what must stay secret for decades. For most organisations that is a short list; move it first, then the rest at a sensible pace (<a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">why</a>).</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Nobody official is asking you to panic this week. The past fortnight showed how little warning you may get next time.</p>
+
+
+
+<h2 class="wp-block-heading">Method and limits</h2>
+
+
+
+<p class="wp-block-paragraph">One TLS handshake to port 443 of one primary domain per organisation, from one location, on one day. It says nothing about systems behind the front door. CDN detection reads web server headers and misses some providers. The certificate and browser-like measurements are new in December. Code and sector-level results are on <a href="https://github.com/spinsphere/nzism-pqc-audit">GitHub</a>. The news picture was checked on 9 December 2026 and is changing daily; claims about unpublished findings cannot be independently verified.</p>
+
+
+
+<h2 class="wp-block-heading">References</h2>
+
+
+
+<ol class="wp-block-list">
+<li>ONCD, NSA and CISA. Joint statement on recent advances in cryptographic and cybersecurity capabilities, 2 December 2026. <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" style="overflow-wrap:anywhere">https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf</a></li>
+
+
+
+<li>OpenAI and Anthropic. Joint statement on recent advances in cryptography, 5 December 2026. <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" style="overflow-wrap:anywhere">https://openai.com/index/joint-statement-recent-advances-cryptography/</a></li>
+
+
+
+<li>Anthropic. Galactic quasi-polynomial quantum algorithms for integral and module lattices, November 2026. <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" style="overflow-wrap:anywhere">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></li>
+
+
+
+<li>Cryptography Incident Review Group. Initial assessment of Anthropic&#8217;s findings on lattice cryptography, 30 November 2026. <a href="https://cirg.org/statements/1/" style="overflow-wrap:anywhere">https://cirg.org/statements/1/</a></li>
+
+
+
+<li>UK NCSC. Statement on recent post-quantum cryptography research, 1 December 2026. <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research" style="overflow-wrap:anywhere">https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</a></li>
+
+
+
+<li>NCSC New Zealand. Preparing for post-quantum cryptography (guidance), 4 December 2026. <a href="https://www.ncsc.govt.nz/protect-your-organisation/preparing-for-post-quantum-cryptography/" style="overflow-wrap:anywhere">https://www.ncsc.govt.nz/protect-your-organisation/preparing-for-post-quantum-cryptography/</a></li>
+
+
+
+<li>NCSC New Zealand. Preparing for post-quantum cryptography (news), 4 December 2026. <a href="https://www.ncsc.govt.nz/news/preparing-for-post-quantum-cryptography/" style="overflow-wrap:anywhere">https://www.ncsc.govt.nz/news/preparing-for-post-quantum-cryptography/</a></li>
+
+
+
+<li>DPMC. New Zealand&#8217;s Cyber Security Strategy 2026–30, February 2026. <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf" style="overflow-wrap:anywhere">https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf</a></li>
+
+
+
+<li>Chrome Root Program. Chrome will soon block certificate chains that include P-256 CA keys, December 2026. <a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o" style="overflow-wrap:anywhere">https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o</a></li>
+
+
+
+<li>Scott Aaronson. Shtetl-Optimized, 25 November 2026. <a href="https://scottaaronson.blog/?p=10379" style="overflow-wrap:anywhere">https://scottaaronson.blog/?p=10379</a></li>
+
+
+
+<li>Scott Aaronson. Now it can be told, Shtetl-Optimized, 30 November 2026. <a href="https://scottaaronson.blog/?p=10405" style="overflow-wrap:anywhere">https://scottaaronson.blog/?p=10405</a></li>
+
+
+
+<li>Scott Aaronson. Shtetl-Optimized, 27 November 2026. <a href="https://scottaaronson.blog/?p=10387" style="overflow-wrap:anywhere">https://scottaaronson.blog/?p=10387</a></li>
+
+
+
+<li>Scott Aaronson. Two podcasts about the quasi-cryptocalypse, 2 December 2026. <a href="https://scottaaronson.blog/?p=10425" style="overflow-wrap:anywhere">https://scottaaronson.blog/?p=10425</a></li>
+
+
+
+<li>Cryptography Incident Review Group. Home page and members, accessed 9 December 2026. <a href="https://cirg.org/" style="overflow-wrap:anywhere">https://cirg.org/</a></li>
+
+
+
+<li>Scientific American. Anthropic mathematician proves Riemann hypothesis, 20 November 2026. <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/" style="overflow-wrap:anywhere">https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/</a></li>
+
+
+
+<li>Simon McCorkindale. Quantum Springtime: harvest now, decrypt later. Kaysec, 6 August 2026. <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html" style="overflow-wrap:anywhere">https://kaysec.spinsphere.xyz/quantum-springtime-harvest-now-decrypt-later-a-look-into-how-whos-actually-farming-your-encrypted-data/</a></li>
+
+
+
+<li>Anastasia Marchenkova. Eight days of telephone, 30 November 2026. <a href="https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved" style="overflow-wrap:anywhere">https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved</a></li>
+
+
+
+<li>Pete Shadbolt. Panic! at the crypto, 6 December 2026. <a href="https://peteshadbolt.co.uk/writing/panic-at-the-crypto/" style="overflow-wrap:anywhere">https://peteshadbolt.co.uk/writing/panic-at-the-crypto/</a></li>
+
+
+
+<li>Md. Sultanul Arifin and co-author. Who chooses post-quantum? Hybrid key exchange on inbound SMTP, arXiv preprint, December 2026. <a href="https://arxiv.org/abs/2612.10319" style="overflow-wrap:anywhere">https://arxiv.org/abs/2612.10319</a></li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><em>Kaysec is the post-quantum security practice of <a href="https://spinsphere.xyz/">Spinsphere</a>, a New Zealand-based quantum technology company. We help NZ organisations with cryptographic inventory, HNDL risk assessment, TLS configuration auditing, and PQC migration planning. <a href="https://spinsphere.xyz/contact">Get in touch</a>.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>Claude, made by Anthropic, was used to assist the research, visuals and writing of this article. Anthropic is one of the companies this article reports on.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em><strong>If it lives long, protect it.</strong></em></p>
+
+
+
+<p class="kaysec-next-steps wp-block-paragraph">See the <a href="https://kaysec.spinsphere.xyz/#theme-services">readiness snapshot</a>, or run the <a href="https://kaysec.spinsphere.xyz/welcome/">free external posture check</a>.</p>
+				</div></article></body></html>

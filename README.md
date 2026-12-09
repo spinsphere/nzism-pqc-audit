@@ -40,24 +40,49 @@ The name of this repository — `nzism-pqc-audit` — reflects that NZISM framin
 
 ---
 
-## April 2026 findings (summary)
+## Latest findings: 8 December 2026
 
-On 14 April 2026 we ran this scanner against 118 New Zealand critical infrastructure entities — covering all seven essential service sectors defined by New Zealand's Department of the Prime Minister and Cabinet (DPMC) critical infrastructure consultation.
+We rescanned the same 118 New Zealand critical infrastructure entities, covering all seven essential service sectors in the Department of the Prime Minister and Cabinet (DPMC) critical infrastructure consultation.
 
-- **116 of 118 scans succeeded.** Two handshake errors.
-- **61 (52.6%) of successful scans** negotiated the post-quantum hybrid `X25519MLKEM768`.
-- **48 of those 61 results came from CDN edges** (Cloudflare, Imperva, AWS CloudFront). Those CDN providers enabled post-quantum TLS by default between 2024 and early 2026, and the NZ entities behind them received that protection transparently.
-- **Only 13 entities (11% of the scanned population)** run post-quantum TLS on infrastructure they operate themselves. They're named in [`results/2026-04-14/origin-honour-roll.md`](results/2026-04-14/origin-honour-roll.md).
-- **The Drinking Water & Wastewater sector had zero self-hosted post-quantum endpoints.**
-- **Four entities sit behind Fastly, which had not rolled out default post-quantum TLS** at the time of the scan.
+- **115 of 118 scans succeeded.** Three handshake errors, the same three as June.
+- **78 (67.8%) negotiated the post-quantum hybrid `X25519MLKEM768`**, up from 60 (52.2%) in June. Eighteen targets gained it and none lost it.
+- **90 (78.3%) negotiated it with a browser-like handshake**, one that offers the hybrid first, as current browsers do. Use 67.8% to compare with earlier scans and 78.3% to describe what a browser gets today.
+- **No server or issuing CA certificate uses a post-quantum signature.** Every certificate seen is RSA or elliptic curve.
+- **"No CDN detected" does not mean self-operated.** Many of those results terminate on a shared redirect service, a website builder or a CDN network that sends no recognisable header.
 
-The sector-aggregated results are in [`results/2026-04-14/summary.json`](results/2026-04-14/summary.json) and [`results/2026-04-14/summary.md`](results/2026-04-14/summary.md). The full write-up — including the global post-quantum trajectory (Gidney 2025, Google's 2029 migration deadline, Google Quantum AI's March 2026 ECC paper, NSA CNSA 2.0, NIST IR 8547), the CDN analysis, the DPMC consultation gap, and what organisations should actually do about it — is on the [Kaysec blog at kaysec.spinsphere.xyz](https://kaysec.spinsphere.xyz).
+| Scan | Targets | Successful | TLS 1.3 | PQC |
+|---|---:|---:|---:|---:|
+| 21 March 2026 | 72 | 70 | 61 (87.1%) | not measurable |
+| [14 April 2026](results/2026-04-14/summary.md) | 118 | 116 | 107 (92.2%) | 61 (52.6%) |
+| [2 June 2026](results/2026-06-02/summary.md) | 118 | 115 | 106 (92.2%) | 60 (52.2%) |
+| [8 December 2026](results/2026-12-08/summary.md) | 118 | 115 | 106 (92.2%) | 78 (67.8%), 90 (78.3%) browser-like |
+
+The sector breakdown, CDN provider coverage, key exchange groups and certificate key types are in [`results/2026-12-08/summary.md`](results/2026-12-08/summary.md) ([`summary.json`](results/2026-12-08/summary.json)), with charts in [`results/2026-12-08/figures/`](results/2026-12-08/figures/). The same month's internet-wide rescan of 116,589 domains is in the companion repository [qgrove](https://github.com/spinsphere/qgrove/tree/main/results/2026-12-08).
+
+### Corrections to earlier results
+
+- **March:** the 0% PQC figure came from a scanner build without ML-KEM support. It is not a measurement.
+- **April and June, Fastly:** the reported absence of PQC was caused by the scanner's handshake order. In December, 3 of 4 Fastly-fronted targets negotiate it when it is offered first.
+- **April and June, "origin" PQC:** results with no CDN detected were described as self-operated infrastructure. That is not established, and the April and June origin honour rolls should not be relied on. December has no honour roll.
+
+The full list is in the [December summary](results/2026-12-08/summary.md#corrections-to-earlier-results).
+
+### Articles
+
+The findings are written up on the [Kaysec blog](https://kaysec.spinsphere.xyz). Archived copies, with their figures, are kept in [`articles/`](articles/) in case the blog is unavailable:
+
+- [Nothing is broken yet. Move anyway.](articles/2026-12-08-nothing-is-broken-yet-move-anyway/README.md) (8 December 2026): the December rescan, the late-2026 lattice results in plain language, and the corrections above.
+- [Quantum Springtime: harvest now, decrypt later](articles/2026-08-06-quantum-springtime-harvest-now-decrypt-later/README.md) (6 August 2026): what harvesting encrypted traffic costs an adversary, and when it is worth it.
+
+### Visual explainers
+
+[`explainers/lattices-and-timeline/`](explainers/lattices-and-timeline/) has self-contained SVG animations of the lattice problems behind ML-KEM and ML-DSA, a cryptography timeline and the five gates of harvest now, decrypt later, with the script that draws them.
 
 ### DPMC consultation submission
 
-On 19 April 2026 we submitted these findings to the Department of the Prime Minister and Cabinet as a formal response to the [Discussion Document on enhancing the cyber security of New Zealand's critical infrastructure system](https://consultation.dpmc.govt.nz/cyber/cyber-security-of-critical-infrastructure/). The full submission PDF is available at [`submissions/Enhancing NZ's critical infrastructure cybersecurity with a PQC perspective - by Spinsphere.pdf`](submissions/Enhancing%20NZ%27s%20critical%20infrastructure%20cybersecurity%20with%20a%20PQC%20perspective%20-%20by%20Spinsphere.pdf).
+On 19 April 2026 we submitted the April findings to DPMC as a formal response to the [Discussion Document on enhancing the cyber security of New Zealand's critical infrastructure system](https://consultation.dpmc.govt.nz/cyber/cyber-security-of-critical-infrastructure/). The submission is in [`submissions/`](submissions/Enhancing%20NZ%27s%20critical%20infrastructure%20cybersecurity%20with%20a%20PQC%20perspective%20-%20by%20Spinsphere.pdf). Its origin-side figures are affected by the corrections above.
 
-We publish **sector-level aggregates only** as public results. We do not publish a per-entity "wall of shame"; we only name the 13 positive origin examples. See [Responsible disclosure](#responsible-disclosure) below.
+We publish **sector-level aggregates only**. See [Responsible disclosure](#responsible-disclosure) below.
 
 ---
 
@@ -131,6 +156,24 @@ nzism-pqc-audit report \
   --output report.html
 ```
 
+### Browser-like handshake (PQC offered first)
+
+By default the scanner offers `X25519MLKEM768` but sends an X25519 key share first, so a server that accepts the offered share is recorded as classical even when it supports the hybrid. To ask the way a current browser does, enable the rustls `prefer-post-quantum` feature in `Cargo.toml` and rebuild:
+
+```toml
+rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs", "tls12", "prefer-post-quantum"] }
+```
+
+The December 2026 browser-like figures were produced this way and cross-checked against OpenSSL 3.5. Keep the default build when comparing with April and June.
+
+### Build a sector summary
+
+```bash
+python3 scripts/build-summary.py --input results.json --output summary.json --scan-date 2026-12-08
+```
+
+`scripts/build-summary.py` turns the per-target JSON into the sector-aggregated `summary.json` used in `results/`.
+
 ### Options
 
 | Flag | Default | Meaning |
@@ -192,11 +235,11 @@ You do not have to use this list. Any text file or CSV in the same shape will wo
 
 ## Responsible disclosure
 
-This repository publishes **sector-level aggregates only** for its own 14 April 2026 scan. We do not publish a per-entity "no PQC" list, because:
+This repository publishes **sector-level aggregates only** for its own scans. We do not publish a per-entity "no PQC" list, because:
 
 1. A single TLS handshake is a narrow signal and could be misread as a total cryptographic posture verdict.
 2. Naming an individual organisation as "not ready" shifts attention away from the system-level question, which is where the cyber-security consultation is actually happening.
-3. The positive cases — organisations that have clearly and deliberately enabled origin-side post-quantum TLS — deserve visible credit, and our [origin honour roll](results/2026-04-14/origin-honour-roll.md) names those.
+3. A front door that negotiates post-quantum TLS may be a CDN, a redirect service or a hosting platform rather than the organisation itself, so even positive results are hard to attribute. The April and June origin honour rolls are kept for the record but, as noted in [Corrections](#corrections-to-earlier-results), should not be relied on.
 
 If you scan your own infrastructure or your own customers' infrastructure, the per-target JSON output will contain everything you need. Please be thoughtful about what you publish.
 
@@ -224,7 +267,7 @@ If anything in this report matters to your organisation, get in touch: `simon [a
 
 ## References
 
-Key primary sources (the full reference list is in the [Kaysec blog report](https://kaysec.spinsphere.xyz)):
+Key primary sources (the full reference lists are in the [articles](articles/)):
 
 - Shor, P. W. (1994). *Algorithms for quantum computation: discrete logarithms and factoring.*
 - NIST. (August 2024). *FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA).* [nist.gov/pqc](https://www.nist.gov/pqc)

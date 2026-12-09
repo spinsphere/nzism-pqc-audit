@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<title>Five gates for harvest now, decrypt later</title>
+<rect x="0.0" y="0.0" width="720.0" height="560.0" fill="#0B1218" rx="10" />
+<text x="30.0" y="42.0" font-size="25" fill="#00E5FF" text-anchor="start" font-weight="700" >Five gates every harvested byte must pass</text>
+<rect x="30.0" y="66.0" width="660.0" height="40.0" fill="#1c3350" rx="6" />
+<text x="360.0" y="92.0" font-size="18" fill="#E8EEF5" text-anchor="middle" font-weight="700" >Encrypted traffic</text>
+<rect x="50.0" y="120.0" width="620.0" height="62.0" fill="#0d1a26" rx="6" stroke="#FFB84D" stroke-width="2"/>
+<text x="360.0" y="146.0" font-size="19" fill="#E8EEF5" text-anchor="middle" font-weight="700" >1. Can they get at it?</text>
+<text x="360.0" y="169.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >Needs a tap or a court order.</text>
+<rect x="76.0" y="194.0" width="568.0" height="62.0" fill="#0d1a26" rx="6" stroke="#FFB84D" stroke-width="2"/>
+<text x="360.0" y="220.0" font-size="19" fill="#E8EEF5" text-anchor="middle" font-weight="700" >2. Can they afford to keep it?</text>
+<text x="360.0" y="243.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >The volumes force them to choose.</text>
+<rect x="102.0" y="268.0" width="516.0" height="62.0" fill="#0d1a26" rx="6" stroke="#FFB84D" stroke-width="2"/>
+<text x="360.0" y="294.0" font-size="19" fill="#E8EEF5" text-anchor="middle" font-weight="700" >3. Will it actually decrypt?</text>
+<text x="360.0" y="317.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >Modern sessions: one quantum job each.</text>
+<rect x="128.0" y="342.0" width="464.0" height="62.0" fill="#0d1a26" rx="6" stroke="#FFB84D" stroke-width="2"/>
+<text x="360.0" y="368.0" font-size="19" fill="#E8EEF5" text-anchor="middle" font-weight="700" >4. Is it still worth anything?</text>
+<text x="360.0" y="391.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >Most of the crop rots.</text>
+<rect x="154.0" y="416.0" width="412.0" height="62.0" fill="#0d1a26" rx="6" stroke="#4CAF7E" stroke-width="2"/>
+<text x="360.0" y="442.0" font-size="19" fill="#E8EEF5" text-anchor="middle" font-weight="700" >5. Would anyone bother?</text>
+<text x="360.0" y="465.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >Only where the value lasts.</text>
+<text x="360.0" y="512.0" font-size="17" fill="#4CAF7E" text-anchor="middle" font-weight="700" >What is left: small piles that still matter decades later</text>
+<text x="360.0" y="540.0" font-size="14" fill="#9EADBD" text-anchor="middle" font-weight="400" >From Kaysec, Quantum Springtime (August 2026)</text>
+</svg>
