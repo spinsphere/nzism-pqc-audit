@@ -311,5 +311,6 @@ def five_gates():
            + "\n".join(body) + "\n</svg>\n")
     open(os.path.join(OUT, "hndl-five-gates.svg"), "w").write(svg)
 
-for f in (lattice_basics, mlkem, mldsa, structure, timeline, global_share, five_gates):
-    f()
+if __name__ == "__main__":
+    for f in (lattice_basics, mlkem, mldsa, structure, timeline, global_share, five_gates):
+        f()

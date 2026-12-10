@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="640" viewBox="0 0 720 640" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The telephone game</title>
+<desc id="d">Four claims that spread between 23 November and 4 December 2026, each set against what was actually published or confirmed.</desc>
+<rect x="0.0" y="0.0" width="720.0" height="640.0" fill="#0B1218" rx="10" />
+<text x="30.0" y="44.0" font-size="25" fill="#00E5FF" text-anchor="start" font-weight="700" >The telephone game</text>
+<text x="30.0" y="72.0" font-size="16" fill="#9EADBD" text-anchor="start" font-weight="400" >What spread, and what was actually there</text>
+<rect x="30.0" y="92.0" width="660.0" height="114.0" fill="#0d1a26" rx="8" />
+<text x="48.0" y="126.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="700" >23 Nov</text>
+<text x="48.0" y="158.0" font-size="19" fill="#FF6B6B" text-anchor="start" font-weight="700" >“AI proved P = NP”</text>
+<text x="48.0" y="184.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400" >what spread</text>
+<line x1="340.0" y1="108.0" x2="340.0" y2="190.0" stroke="#1c3350" stroke-width="2" />
+<text x="356.0" y="120.0" font-size="13" fill="#4CAF7E" text-anchor="start" font-weight="700" >what was there</text>
+<text x="356.0" y="144.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >Labs proved VP ≠ VNP, a cousin of P vs NP.</text>
+<text x="356.0" y="166.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >It says some problems are hard: the</text>
+<text x="356.0" y="188.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >opposite of a shortcut.</text>
+<rect x="30.0" y="218.0" width="660.0" height="114.0" fill="#0d1a26" rx="8" />
+<text x="48.0" y="252.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="700" >28-29 Nov</text>
+<text x="48.0" y="284.0" font-size="19" fill="#FF6B6B" text-anchor="start" font-weight="700" >“A lab cracked RSA”</text>
+<text x="48.0" y="310.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400" >what spread</text>
+<line x1="340.0" y1="234.0" x2="340.0" y2="316.0" stroke="#1c3350" stroke-width="2" />
+<text x="356.0" y="246.0" font-size="13" fill="#4CAF7E" text-anchor="start" font-weight="700" >what was there</text>
+<text x="356.0" y="270.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >No evidence, then or since. The paper</text>
+<text x="356.0" y="292.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >that came out on 30 November was about</text>
+<text x="356.0" y="314.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >lattices, and impractical.</text>
+<rect x="30.0" y="344.0" width="660.0" height="114.0" fill="#0d1a26" rx="8" />
+<text x="48.0" y="378.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="700" >3 Dec</text>
+<text x="48.0" y="410.0" font-size="19" fill="#FF6B6B" text-anchor="start" font-weight="700" >“P-256 was broken”</text>
+<text x="48.0" y="436.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400" >what spread</text>
+<line x1="340.0" y1="360.0" x2="340.0" y2="442.0" stroke="#1c3350" stroke-width="2" />
+<text x="356.0" y="372.0" font-size="13" fill="#4CAF7E" text-anchor="start" font-weight="700" >what was there</text>
+<text x="356.0" y="396.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >A source told Bruce Schneier so. To</text>
+<text x="356.0" y="418.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >cryptographers, “broken” can mean weaker</text>
+<text x="356.0" y="440.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >than thought. Unconfirmed.</text>
+<rect x="30.0" y="470.0" width="660.0" height="114.0" fill="#0d1a26" rx="8" />
+<text x="48.0" y="504.0" font-size="15" fill="#9EADBD" text-anchor="start" font-weight="700" >4 Dec</text>
+<text x="48.0" y="536.0" font-size="19" fill="#FF6B6B" text-anchor="start" font-weight="700" >“OpenAI proved P = BQP”</text>
+<text x="48.0" y="562.0" font-size="13" fill="#9EADBD" text-anchor="start" font-weight="400" >what spread</text>
+<line x1="340.0" y1="486.0" x2="340.0" y2="568.0" stroke="#1c3350" stroke-width="2" />
+<text x="356.0" y="498.0" font-size="13" fill="#4CAF7E" text-anchor="start" font-weight="700" >what was there</text>
+<text x="356.0" y="522.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >OpenAI denied it. No paper existed.</text>
+<text x="356.0" y="544.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >Bitcoin still fell by up to 20%</text>
+<text x="356.0" y="566.0" font-size="14.5" fill="#E8EEF5" text-anchor="start" font-weight="400" >within a day.</text>
+<text x="360.0" y="620.0" font-size="14" fill="#9EADBD" text-anchor="middle" font-weight="400" >After Anastasia Marchenkova's account of the fortnight</text>
+</svg>

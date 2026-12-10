@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Galactic: how big is too big?</title>
+<desc id="d">A doubling scale from 2^0 to 2^1000 marking the 2017 SHA-1 collision (about 2^63), a year of Bitcoin mining (about 2^95), today's best attack on ML-KEM-512 (about 2^118), atoms in the observable universe (about 2^266), 2^300, and the November quantum attack on ML-KEM-512, beyond 2^1000.</desc>
+<rect x="0.0" y="0.0" width="720.0" height="660.0" fill="#0B1218" rx="10" />
+<text x="30.0" y="44.0" font-size="25" fill="#00E5FF" text-anchor="start" font-weight="700" >Galactic: how big is too big?</text>
+<rect x="20.0" y="82.0" width="680.0" height="470.0" fill="#0d1a26" rx="8" />
+<text x="360.0" y="112.0" font-size="15" fill="#9EADBD" text-anchor="middle" font-weight="400" >Each step up the scale doubles the number. Equal spacing hides vast gaps.</text>
+<rect x="101.0" y="160.0" width="18.0" height="360.0" fill="#1c3350" rx="9" />
+<line x1="90.0" y1="520.0" x2="98.0" y2="520.0" stroke="#9EADBD" stroke-width="1" />
+<text x="84.0" y="525.0" font-size="14" fill="#9EADBD" text-anchor="end" font-weight="400">2<tspan dy="-5.6" font-size="9.2">0</tspan><tspan dy="5.6"> </tspan></text>
+<line x1="90.0" y1="430.0" x2="98.0" y2="430.0" stroke="#9EADBD" stroke-width="1" />
+<text x="84.0" y="435.0" font-size="14" fill="#9EADBD" text-anchor="end" font-weight="400">2<tspan dy="-5.6" font-size="9.2">250</tspan><tspan dy="5.6"> </tspan></text>
+<line x1="90.0" y1="340.0" x2="98.0" y2="340.0" stroke="#9EADBD" stroke-width="1" />
+<text x="84.0" y="345.0" font-size="14" fill="#9EADBD" text-anchor="end" font-weight="400">2<tspan dy="-5.6" font-size="9.2">500</tspan><tspan dy="5.6"> </tspan></text>
+<line x1="90.0" y1="250.0" x2="98.0" y2="250.0" stroke="#9EADBD" stroke-width="1" />
+<text x="84.0" y="255.0" font-size="14" fill="#9EADBD" text-anchor="end" font-weight="400">2<tspan dy="-5.6" font-size="9.2">750</tspan><tspan dy="5.6"> </tspan></text>
+<line x1="90.0" y1="160.0" x2="98.0" y2="160.0" stroke="#9EADBD" stroke-width="1" />
+<text x="84.0" y="165.0" font-size="14" fill="#9EADBD" text-anchor="end" font-weight="400">2<tspan dy="-5.6" font-size="9.2">1000</tspan><tspan dy="5.6"> </tspan></text>
+<circle cx="110.0" cy="497.3" r="7" fill="#9EADBD" />
+<path d="M118,497.3 L150,497.3 L180,500 L194,500" fill="none" stroke="#9EADBD" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="505.0" font-size="18" fill="#E8EEF5" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">63</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="505.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">the 2017 SHA-1 collision</text>
+<circle cx="110.0" cy="485.8" r="7" fill="#9EADBD" />
+<path d="M118,485.8 L150,485.8 L180,447 L194,447" fill="none" stroke="#9EADBD" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="452.0" font-size="18" fill="#E8EEF5" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">95</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="452.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">roughly all Bitcoin mining in a year</text>
+<circle cx="110.0" cy="477.5" r="7" fill="#4CAF7E" />
+<path d="M118,477.5 L150,477.5 L180,394 L194,394" fill="none" stroke="#4CAF7E" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="399.0" font-size="18" fill="#4CAF7E" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">118</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="399.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">best known attack on ML-KEM-512 today</text>
+<circle cx="110.0" cy="424.2" r="7" fill="#9EADBD" />
+<path d="M118,424.2 L150,424.2 L180,317 L194,317" fill="none" stroke="#9EADBD" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="322.0" font-size="18" fill="#E8EEF5" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">266</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="322.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">atoms in the observable universe (about)</text>
+<circle cx="110.0" cy="412.0" r="7" fill="#FFB84D" />
+<path d="M118,412.0 L150,412.0 L180,264 L194,264" fill="none" stroke="#FFB84D" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="269.0" font-size="18" fill="#FFB84D" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">300</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="269.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">top of the quasi-polynomial range at n = 256</text>
+<circle cx="110.0" cy="160.0" r="7" fill="#FF6B6B" />
+<path d="M118,160.0 L150,160.0 L180,180 L194,180" fill="none" stroke="#FF6B6B" stroke-width="1.5" opacity="0.7"/>
+<text x="202.0" y="185.0" font-size="18" fill="#FF6B6B" text-anchor="start" font-weight="700">2<tspan dy="-7.2" font-size="11.9">1000</tspan><tspan dy="7.2"> </tspan></text>
+<text x="288.0" y="185.0" font-size="14.5" fill="#9EADBD" text-anchor="start" font-weight="400">November attack on ML-KEM-512: far more</text>
+<text x="360.0" y="590.0" font-size="16" fill="#E8EEF5" text-anchor="middle" font-weight="400">Quasi-polynomial at n = 256 can mean anything from about 2<tspan dy="-6.4" font-size="10.6">64</tspan><tspan dy="6.4"> </tspan> to past 2<tspan dy="-6.4" font-size="10.6">300</tspan><tspan dy="6.4"> </tspan>,</text>
+<text x="360.0" y="614.0" font-size="16" fill="#E8EEF5" text-anchor="middle" font-weight="400">depending on hidden constants. Against ML-KEM-512 the review group puts this</text>
+<text x="360.0" y="638.0" font-size="16" fill="#E8EEF5" text-anchor="middle" font-weight="400">attack far beyond 2<tspan dy="-6.4" font-size="10.6">1000</tspan><tspan dy="6.4"> </tspan> quantum operations. Hence “galactic”.</text>
+</svg>

@@ -4,9 +4,13 @@
 <style>body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:17px/1.6 Georgia,serif;color:#222}img,svg{max-width:100%;height:auto}
 figure{margin:1.5rem 0}figcaption{font-size:.9em;color:#555}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.3rem .5rem}
 h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-left:1rem;color:#444}</style></head>
-<body><header><p><p><em>Archived copy of <a href="https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/">https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/</a>, published by Kaysec on 2026-12-08. Snapshot taken 2026-12-10. The live page is the canonical version.</em></p></p><h1>Nothing is broken yet. Move anyway.</h1></header>
+<body><header><p><p><em>Archived copy of <a href="https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/">https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/</a>, published by Kaysec on 2026-12-08 (last updated 2026-12-10). Snapshot taken 2026-12-10. The live page is the canonical version.</em></p></p><h1>Nothing is broken yet. Move anyway.</h1></header>
 <article><div class="entry-content">
 				    
+<p class="kaysec-editors-note wp-block-paragraph"><em><strong>Updated 10 December 2026.</strong> Since we published, Anastasia Marchenkova has released a video, <a href="https://www.youtube.com/watch?v=kWq9EZRaYmE">The Truth About Anthropic &#8220;Breaking Encryption&#8221;: Is Quantum Dead?</a>, which walks through the whole fortnight and reads the lattice paper&#8217;s title one phrase at a time. We have rebuilt our post-quantum section along the same lines, with a new picture for each phrase and a calculator for what &#8220;galactic&#8221; means, and added events we had left out: a false rumour that briefly took as much as a fifth off Bitcoin&#8217;s price, Bitcoin developers&#8217; turn to post-quantum signatures, and the backlash among cryptographers. Our scan results and conclusions are unchanged. Thank you, Anastasia.</em></p>
+
+
+
 <p class="wp-block-paragraph"><em>In a fortnight, the internet heard that AI had solved the most famous problem in mathematics, broken RSA and proved P = NP. Some of that was claimed, some was garbled, and one part is serious enough that governments changed their tone. Here is what happened in plain language, what the new lattice mathematics does and doesn&#8217;t do to post-quantum cryptography, and what we found when we rescanned New Zealand&#8217;s critical infrastructure, including where our own earlier numbers were wrong.</em></p>
 
 
@@ -49,7 +53,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><div style="overflow-x:auto"><a href="assets/cryptography-timeline.svg"><img class="" src="assets/cryptography-timeline.svg" alt="Timeline of cryptography from the Caesar cipher to the 2030 and 2035 retirement dates for RSA and elliptic curves" style="display:block;width:100%;height:auto;min-width:560px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">A simplified timeline. Hollow circles are dates still ahead. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><div style="overflow-x:auto"><a href="assets/cryptography-timeline-r2.svg"><img class="" src="assets/cryptography-timeline-r2.svg" alt="Timeline of cryptography from the Caesar cipher to the 2030 and 2035 retirement dates for RSA and elliptic curves" style="display:block;width:100%;height:auto;min-width:560px"/></a></div><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">A simplified timeline. Hollow circles are dates still ahead. On a phone, swipe sideways or tap to enlarge.</figcaption></figure>
 
 
 
@@ -74,7 +78,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<li><strong>23 November:</strong> both labs posted proofs that <strong>VP is not VNP</strong>, a question about which algebraic formulas can be computed efficiently. It is a cousin of the famous P versus NP problem, not the same thing. Anthropic&#8217;s own notes say it <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">does not settle P vs NP</a>.</li>
+<li><strong>23 November:</strong> both labs posted proofs that <strong>VP is not VNP</strong>, a question about which algebraic formulas can be computed efficiently. It is a cousin of the famous P versus NP problem, not the same thing, and it points the other way: it says certain formulas have <em>no</em> efficient shortcut. Anthropic&#8217;s own notes say it <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">does not settle P vs NP</a>.</li>
 </ul>
 
 
@@ -83,15 +87,23 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
+<p class="wp-block-paragraph"><strong>BQP</strong> is the set of problems a quantum computer can solve efficiently, such as factoring with Shor&#8217;s algorithm. A proof that P = BQP would mean an ordinary computer could do anything a quantum computer can, and RSA and elliptic curves would fall without waiting for quantum hardware. Nobody has proved that either, though for one Friday in December the markets thought somebody had (below).</p>
+
+
+
 <h3 class="wp-block-heading">Then the telephone game</h3>
 
 
 
-<p class="wp-block-paragraph">Somewhere between &#8220;VP is not VNP&#8221; and social media, the ≠ became an =. On 25 November the computer scientist Scott Aaronson wrote that he was <a href="https://scottaaronson.blog/?p=10379">&#8220;virtually certain, from multiple reliable sources&#8221;</a> that AI labs were sitting on cryptography &#8220;bombshells&#8221;, while saying he was much less sure what they were. Over the following days the story grew into claims that RSA-2048 had been broken, <a href="https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm">reported by RNZ on 1 December</a> as rumour, with Elon Musk saying he had heard it from a few people. Anastasia Marchenkova&#8217;s <a href="https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved">&#8220;Eight Days of Telephone&#8221;</a> traces how the whole thing mutated.</p>
+<p class="wp-block-paragraph">Somewhere between &#8220;VP is not VNP&#8221; and social media, the ≠ became an =. On 25 November the computer scientist Scott Aaronson wrote that he was <a href="https://scottaaronson.blog/?p=10379">&#8220;virtually certain, from multiple reliable sources&#8221;</a> that AI labs were sitting on cryptography &#8220;bombshells&#8221;, while saying he was much less sure what they were. Over the following days the story grew into claims that RSA-2048 had been broken, <a href="https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm">reported by RNZ on 1 December</a> as rumour, with Elon Musk saying he had heard it from a few people. Anastasia Marchenkova&#8217;s <a href="https://quantumfrontier.substack.com/p/eight-days-of-telephone-how-ai-proved">&#8220;Eight Days of Telephone&#8221;</a> traces how the whole thing mutated, and her <a href="https://www.youtube.com/watch?v=kWq9EZRaYmE">follow-up video</a> carries the story through the following week.</p>
 
 
 
-<p class="wp-block-paragraph">The best detail: someone published a cryptographic fingerprint of a forthcoming paper&#8217;s title, to prove they knew it without revealing it. Others <a href="https://scottaaronson.blog/?p=10405">recovered the title by guessing</a>, with AI help. A secret, however long, is only as safe as it is hard to guess.</p>
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/telephone-game.svg" alt="Four rumours from 23 November to 4 December 2026, each set against what was actually there" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Four things the internet heard, and what was there. After Marchenkova&#8217;s account.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The best detail: on 30 November, the Cardano founder Charles Hoskinson and the cryptographer Nadim Kobeissi each published a cryptographic fingerprint (a SHA-256 and a SHA3-256 hash) of a forthcoming paper&#8217;s title, to prove they knew it without revealing it. A hash cannot be run backwards, but academic titles use a small vocabulary, so others had AI models generate likely titles until one matched both fingerprints, and <a href="https://scottaaronson.blog/?p=10405">recovered it</a>: <em>Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings</em>. A secret, however long, is only as safe as it is hard to guess. That title turns out to be a good map of the mathematics, and we use it below.</p>
 
 
 
@@ -124,7 +136,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<li><strong>2 December:</strong> the US Office of the National Cyber Director, NSA and CISA <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">said</a> AI companies had &#8220;disclosed discoveries that impact the security of some cryptography currently in use&#8221;, and assessed that these &#8220;do not present an immediate and widespread threat&#8221;. The NSA separately urged owners of US national security systems to move to post-quantum cryptography immediately.</li>
+<li><strong>2 December:</strong> the US Office of the National Cyber Director, NSA and CISA <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">said</a> AI companies had &#8220;disclosed discoveries that impact the security of some cryptography currently in use&#8221;, and assessed that these &#8220;do not present an immediate and widespread threat&#8221;. The NSA separately urged owners of US national security systems to move to post-quantum cryptography immediately. The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">jointly urged</a> organisations to move to NIST&#8217;s post-quantum standards as soon as possible, and Cloudflare&#8217;s chief executive, Matthew Prince, <a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556">added</a>: &#8220;Do not ignore this. Do not underestimate it.&#8221;</li>
 
 
 
@@ -132,7 +144,15 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<li><strong>5 December:</strong> OpenAI and Anthropic <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">jointly confirmed</a> that they had each found weaknesses &#8220;in the underlying mathematics&#8221; of some internet cryptography. They say NIST&#8217;s post-quantum standards are not affected, the weaknesses are unrelated to the lattice papers, and they are not publishing their methods.</li>
+<li><strong>3 December:</strong> nine Bitcoin Core developers, signing as individuals, <a href="https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027">said</a>: &#8220;We are making the availability of post-quantum signatures in Bitcoin our top priority.&#8221; They plan draft proposals by the end of January 2027: a post-quantum signature scheme, its use in Bitcoin Script and at least one new output type. &#8220;We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now,&#8221; <a href="https://groups.google.com/g/bitcoindev/c/5f2hUqD60ic/m/aWdUJXW2CQAJ">they wrote</a>. On 7 December one of them, Antoine Poinsot, <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338">published a design</a> worked out with the other signers. It is built on SHRINCS, a hash-based signature scheme whose security &#8220;rests only on SHA256&#8221;, rather than ML-DSA, because &#8220;the recent breakthrough in lattice-based cryptography&#8221; drives &#8220;some concern that particular parameters we pick today might not be considered secure in the future&#8221;. They expect other post-quantum systems may be added later. For a community that had long called quantum a distant worry, it was a sharp turn.</li>
+
+
+
+<li><strong>4 December:</strong> a false rumour moved markets. It came from Martin Shkreli, still better known as &#8220;Pharma Bro&#8221;: the man who in 2015 raised the price of Daraprim, a decades-old drug for a parasitic infection that can kill people with HIV, <a href="https://www.ftc.gov/system/files/documents/cases/865_2022.01.14_opinion_and_order.pdf">from US$17.60 to US$750 a tablet</a>, was later convicted of securities fraud, and is <a href="https://www.npr.org/2022/01/14/1073161736/pharma-bro-martin-shkreli-barred">barred for life</a> from the pharmaceutical industry (in October the FTC <a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-ask-federal-court-hold-martin-shkreli-contempt-allegedly-violating-lifetime">asked a court to hold him in contempt</a> for allegedly breaking that ban). Citing unverified sources, he posted that OpenAI had privately given US intelligence a proof that P = BQP. He is also, as Scott Aaronson <a href="https://scottaaronson.blog/?p=10454">noted</a>, a short-seller of quantum computing companies, whose valuations reportedly fell by about a billion dollars on the news. Bitcoin fell sharply, briefly below US$42,000, about a fifth below where the day began, and 24-hour liquidations across crypto markets reached about US$3.65 billion, <a href="https://www.fxstreet.com/cryptocurrencies/news/bitcoin-drops-to-45k-as-openai-rumor-sparks-36b-liquidations-202612050111">according to CoinGlass data</a>. OpenAI researchers <a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">denied it</a> within hours. Shkreli then said he doesn&#8217;t &#8220;even know what these letters or &#8216;complexity classes&#8217; mean&#8221; and had &#8220;woke up, got a phone call, and reported what [he] heard&#8221;. No paper, preprint or proof ever existed.</li>
+
+
+
+<li><strong>5 December:</strong> OpenAI and Anthropic <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">jointly confirmed</a> that they had each found weaknesses &#8220;in the underlying mathematics&#8221; of some internet cryptography. They say NIST&#8217;s post-quantum standards are not affected, the weaknesses are unrelated to the lattice papers, and they are not publishing their methods. Both are bringing their own migration forward &#8220;from several years out to the first half of 2027&#8221;.</li>
 
 
 
@@ -141,11 +161,19 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<p class="wp-block-paragraph">Which cryptography? Officially, nobody has said. Several experts suspect 256-bit elliptic curves, the family behind much of today&#8217;s web security, and Bruce Schneier has written that <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">a reliable source told him P-256 &#8220;was broken&#8221;</a>, adding that he had no details and that to a cryptographer &#8220;broken&#8221; does not mean what it means to most people: weaker than expected, not necessarily exploitable. Treat that as unconfirmed. There was also a rumour that OpenAI had proved that ordinary computers can efficiently do anything quantum computers can; <a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">OpenAI researchers denied it</a>.</p>
+<p class="wp-block-paragraph">Which cryptography? Officially, nobody has said. Several experts suspect 256-bit elliptic curves, the family behind much of today&#8217;s web security, and Bruce Schneier has written that <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">a reliable source told him P-256 &#8220;was broken&#8221;</a>, adding that he had no details and that to a cryptographer &#8220;broken&#8221; does not mean what it means to most people: weaker than expected, not necessarily exploitable. Treat that as unconfirmed. Bitcoin uses a different 256-bit curve, secp256k1, so a weakness in P-256 would not automatically carry over. And as Pete Shadbolt <a href="https://peteshadbolt.co.uk/writing/panic-at-the-crypto/">points out</a>, a classical weakness of that kind would explain the urgency even if a large quantum computer never arrives.</p>
 
 
 
-<figure class="wp-block-table"><table><thead><tr><th>What you rely on</th><th>Where it stood on 9 December</th></tr></thead><tbody><tr><td>RSA</td><td>No public break. Still falls to a large future quantum computer.</td></tr><tr><td>Elliptic curves (ECDH, ECDSA, Ed25519, X25519)</td><td>The area of most speculation. No official confirmation. Also falls to a large quantum computer.</td></tr><tr><td>ML-KEM and ML-DSA</td><td>Theoretical advances published against their family of mathematics. Nothing practical against the standards.</td></tr><tr><td>SLH-DSA (hash-based signatures), AES, SHA-2</td><td>Nothing published that affects deployed versions.</td></tr></tbody></table></figure>
+<figure class="wp-block-table"><table><thead><tr><th>What you rely on</th><th>Where it stood on 9 December</th></tr></thead><tbody><tr><td>RSA</td><td>No public break. Still falls to a large future quantum computer.</td></tr><tr><td>Elliptic curves (ECDH, ECDSA, Ed25519, X25519)</td><td>The area of most speculation. No official confirmation. Also falls to a large quantum computer. Bitcoin&#8217;s curve is not P-256.</td></tr><tr><td>ML-KEM and ML-DSA</td><td>Theoretical advances published against their family of mathematics. Nothing practical against the standards.</td></tr><tr><td>SLH-DSA (hash-based signatures), AES, SHA-2</td><td>Nothing published that affects deployed versions.</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Why many cryptographers are unhappy</h3>
+
+
+
+<p class="wp-block-paragraph">Marchenkova&#8217;s video captures a backlash that has been building since. Ominous warnings came with no published detail, which helped feed a market crash and left independent engineers reading an NSA inventory list to work out that 256-bit elliptic curves were the worry and ML-KEM and ML-DSA were not. Reports that the NSA asked the labs to stop uncoordinated cryptography research, and new limits on what researchers and students can explore with frontier models, alarm academics who expect cryptanalysis to be done in the open. As critics point out, keeping the findings locked away does not stop another country&#8217;s researchers, with their own AI, from finding the same mathematics.</p>
 
 
 
@@ -153,7 +181,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<p class="wp-block-paragraph">NIST&#8217;s two main replacements, <strong>ML-KEM</strong> (for agreeing keys) and <strong>ML-DSA</strong> (for signatures), are built on <strong>lattices</strong>: regular grids of points, in hundreds of dimensions. You don&#8217;t need the algebra to get the idea. Four pictures will do. Each loops.</p>
+<p class="wp-block-paragraph">NIST&#8217;s two main replacements, <strong>ML-KEM</strong> (for agreeing keys) and <strong>ML-DSA</strong> (for signatures), are built on <strong>lattices</strong>: regular grids of points, in hundreds of dimensions. You don&#8217;t need the algebra to get the idea. Three pictures show how the standards work, then we read the November paper&#8217;s title one phrase at a time. The animations loop.</p>
 
 
 
@@ -181,41 +209,124 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<h3 class="wp-block-heading">4. The shortcut, and the catch</h3>
+<h3 class="wp-block-heading">Reading the title, one phrase at a time</h3>
 
 
 
-<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/lattice-4-structure.svg" alt="Animation: one arrow turned a quarter turn gives a second; the grid they make maps onto itself when rotated" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">These lattices are <strong>structured</strong>: a few stored arrows generate the rest. That is why keys are around a kilobyte or two instead of vastly larger.</figcaption></figure>
+<p class="wp-block-paragraph">The title recovered from those fingerprints was <em>Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings</em>. Almost every phrase tells you something. This walk-through follows the one in <a href="https://www.youtube.com/watch?v=kWq9EZRaYmE">Anastasia Marchenkova&#8217;s video</a>, which we recommend; the pictures are ours.</p>
 
 
 
-<h3 class="wp-block-heading">What the November paper does</h3>
+<h4 class="wp-block-heading">Quantum</h4>
 
 
 
-<p class="wp-block-paragraph">The paper is titled, with admirable candour, <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"><em>Galactic quasi-polynomial quantum algorithms for integral and module lattices</em></a>. Translated:</p>
+<p class="wp-block-paragraph">The attack needs a large, error-corrected quantum computer, which does not exist yet. It does nothing for someone with ordinary computers. That is worth saying because post-quantum cryptography runs on ordinary computers today, and two earlier candidates in NIST&#8217;s competition, SIKE and Rainbow, were broken on ordinary ones.</p>
 
 
 
-<ul class="wp-block-list">
-<li><strong>Quantum:</strong> it needs a large quantum computer. It does nothing for an attacker with ordinary ones.</li>
+<h4 class="wp-block-heading">Quasi-polynomial</h4>
 
 
 
-<li><strong>Quasi-polynomial:</strong> as the structured pieces get bigger, the work grows far more slowly than the exponential growth everyone assumed, though faster than a truly efficient (polynomial) method. That is a big theoretical step.</li>
+<p class="wp-block-paragraph">This is a speed class. The best known attacks on lattices are exponential: every step up in size multiplies the work. Shor&#8217;s algorithm breaks RSA because its work grows only polynomially, like n<sup>2</sup> or n<sup>3</sup>, which a big enough quantum computer can manage. Quasi-polynomial sits in between, growing like 2 raised to a power of log n. For large enough problems that is far cheaper than exponential, which is why it is a real theoretical step. Where &#8220;large enough&#8221; begins is the catch.</p>
 
 
 
-<li><strong>Module lattices over power-of-two cyclotomic rings:</strong> the structured family in picture 4, which is the family ML-KEM and ML-DSA use.</li>
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-2-quasi-polynomial.svg" alt="Animation: exponential, polynomial and quasi-polynomial growth curves; the quasi-polynomial curve crosses below the exponential one only beyond a certain size, and larger constants push that point off the chart" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Illustrative curves: 2<sup>0.292n</sup> (lattice sieving), n<sup>3</sup>, and 2<sup>(log n)<sup>2</sup></sup>. The real constants are what make the paper &#8220;galactic&#8221;.</figcaption></figure>
 
 
 
-<li><strong>Galactic:</strong> the advantage only appears at sizes nobody will ever use. The authors say the algorithms &#8220;are not practical for the parameter sets of ML-KEM and ML-DSA&#8221;.</li>
-</ul>
+<h4 class="wp-block-heading">Integral lattices</h4>
 
 
 
-<p class="wp-block-paragraph">The <a href="https://cirg.org/statements/1/">review group&#8217;s assessment</a> agrees, and adds the scale: even 2<sup>1000</sup> quantum operations (a number about 300 digits long) would fall far short of what the attack needs against the smallest versions. It also notes that the speed-up applies as the structured pieces grow, while ML-KEM and ML-DSA get stronger by using more pieces of a fixed size. The UK&#8217;s NCSC says the work <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">does not threaten the deployed standards</a>.</p>
+<p class="wp-block-paragraph">A lattice is a regular grid of points, in practice with hundreds of dimensions. It is <em>integral</em> when measuring any two of its arrows against each other (their dot product) always gives a whole number; lattices built from whole-number coordinates, as in ML-KEM, are like this. Lattice cryptography rests on questions that are easy to ask and hard to answer in high dimensions: which jump between points is the shortest (the shortest vector problem), and are two grids really the same grid, turned (lattice isomorphism)?</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-3-integral-lattices.svg" alt="Animation: a grid generated by two arrows with whole-number dot products, then the question of the shortest jump, then two grids that may be rotated copies of each other" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Easy to see in two dimensions. With 500, there are far too many jumps to check.</figcaption></figure>
+
+
+
+<h4 class="wp-block-heading">Module lattices</h4>
+
+
+
+<p class="wp-block-paragraph">A completely random lattice makes keys big. <a href="https://frodokem.org/">FrodoKEM</a>, an unstructured design that NIST considered and did not choose, has public keys of about 10 to 22 kilobytes. Module lattices instead work with a small grid of structured blocks, which brings ML-KEM&#8217;s public key down to between 800 and 1,568 bytes. This is the &#8220;ML&#8221; in ML-KEM and ML-DSA.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-4-module-lattices.svg" alt="Animation: one large random grid of numbers, then a two-by-two grid of blocks, each generated from one stored row" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">NIST chose compact, structured lattices in 2022 over bigger unstructured ones. This is the trade-off the paper probes.</figcaption></figure>
+
+
+
+<h4 class="wp-block-heading">Small rank</h4>
+
+
+
+<p class="wp-block-paragraph">Rank is the number of blocks. ML-KEM uses 2, 3 or 4 (ML-KEM-512, -768 and -1024). ML-DSA uses grids from 4 &#215; 4 to 8 &#215; 7, and Falcon, being standardised as FN-DSA, uses rank 2. Small ranks are what keep keys small enough for everyday web traffic. They also matter for the attack: ML-KEM gets stronger by adding blocks of a fixed size, while the November algorithms gain as the blocks themselves grow.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-5-small-rank.svg" alt="Block grids for ML-KEM (2 by 2 to 4 by 4), ML-DSA (4 by 4 to 8 by 7) and Falcon (rank 2), with public-key sizes" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Public-key sizes in bytes. Each square stands for a block of 256 numbers.</figcaption></figure>
+
+
+
+<h4 class="wp-block-heading">Power-of-two</h4>
+
+
+
+<p class="wp-block-paragraph">Each block holds n numbers, where n is a power of two: 256 for ML-KEM and ML-DSA, 512 or 1,024 for Falcon. That lets a chip split a multiplication in half, then in half again (the number-theoretic transform), so encryption stays fast.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-6-power-of-two.svg" alt="Animation: a block of 256 numbers split in half eight times down to single numbers" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">About a thousand small steps instead of 65,536 multiplications.</figcaption></figure>
+
+
+
+<h4 class="wp-block-heading">Cyclotomic rings</h4>
+
+
+
+<p class="wp-block-paragraph">Instead of storing or sending a 256 &#215; 256 block of numbers, you send one row of 256. Every other row is the one above shifted one place, with the number that falls off the end wrapped round to the front and its sign flipped. Mathematically, that is arithmetic with polynomials modulo x<sup>256</sup> + 1, and it shrinks each block 256-fold. The price is structure: the rows are no longer independent, and a repeating pattern is exactly what an attacker looks for. Finding hidden patterns is what quantum algorithms are good at.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/title-7-cyclotomic-rings.svg" alt="Animation: one row of eight numbers generates an eight-by-eight block, each row shifted right with the wrapped number changing sign" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Eight numbers here; 256 in ML-KEM and ML-DSA.</figcaption></figure>
+
+
+
+<h4 class="wp-block-heading">Galactic</h4>
+
+
+
+<p class="wp-block-paragraph">The published paper, <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"><em>Galactic quasi-polynomial quantum algorithms for integral and module lattices</em></a>, added one word, with admirable candour. &#8220;Galactic&#8221; is mathematicians&#8217; slang for an algorithm that only wins at sizes far beyond anything anyone will use. At n = 256, a quasi-polynomial cost could be anything from about 2<sup>64</sup> steps, which would be alarming, to past 2<sup>300</sup>, which is hopeless, depending on the exponent and hidden constants. The paper and its companion work give concrete bounds, and the authors say the algorithms &#8220;are not practical for the parameter sets of ML-KEM and ML-DSA&#8221;.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/galactic-scale.svg" alt="A doubling scale from 2 to the 0 to 2 to the 1000, marking the SHA-1 collision, a year of Bitcoin mining, the best known attack on ML-KEM-512, the atoms in the observable universe, 2 to the 300, and the November attack" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Each step up doubles the number, so equal spacing hides enormous gaps.</figcaption></figure>
+
+
+
+<p><em>The live article has an interactive calculator here: slide the exponent c in 2<sup>(log<sub>2</sub> 256)<sup>c</sup></sup> and watch the cost go from 2<sup>64</sup> (c = 2) past 2<sup>300</sup> (c &#8776; 2.75) to 2<sup>1000</sup> (c &#8776; 3.33).</em></p>
+
+
+
+
+<h3 class="wp-block-heading">Why it does not threaten the standards</h3>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://cirg.org/statements/1/">review group&#8217;s assessment</a> agrees with the authors, and adds the scale: even 2<sup>1000</sup> quantum operations (a number about 300 digits long) would fall far short of what the attack needs against the smallest versions. It also notes the mismatch in the picture below: the speed-up applies as the structured pieces grow, while ML-KEM and ML-DSA get stronger by using more pieces of a fixed size. The UK&#8217;s NCSC says the work <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">does not threaten the deployed standards</a>.</p>
+
+
+
+<figure class="kaysec-figure" style="margin:1.6em auto;max-width:720px"><img class="" src="assets/attack-knobs.svg" alt="ML-KEM adds security by using more blocks of 256 numbers; the November attack gains as the blocks themselves get bigger" style="display:block;width:100%;height:auto"/><figcaption style="font-size:0.9em;opacity:0.8;margin-top:0.5em">Two different knobs. From the CIRG assessment.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Quantum lattice scares have turned on fine print before. In 2016, Ronald Cramer, L&#233;o Ducas, Chris Peikert and Oded Regev <a href="https://eprint.iacr.org/2015/313">found a quantum algorithm</a> for <em>ideal</em> lattices over the same power-of-two rings; it was real, but its approximation was too loose to touch Ring-LWE or Kyber, the forerunner of ML-KEM. In April 2024, Yilei Chen <a href="https://eprint.iacr.org/2024/555">posted a quantum algorithm</a> that would have reached all lattices, even unstructured ones; a bug was found within days and the claim withdrawn. This time the proof is machine-checked and the experts accept it. What holds it back is the constants.</p>
 
 
 
@@ -260,7 +371,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<li><strong>The government strategy</strong> already names the risk. The <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf">Cyber Security Strategy 2026–30</a> warns quantum computing could turn &#8220;today&#8217;s secure communications into tomorrow&#8217;s open books&#8221;, and the <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-action-plan-2026-27.pdf">action plan</a> gives the NCSC a task on quantum-resistant cryptographic material.</li>
+<li><strong>The government strategy</strong> already names the risk. The <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf">Cyber Security Strategy for 2026 to 2030</a> warns quantum computing could turn &#8220;today&#8217;s secure communications into tomorrow&#8217;s open books&#8221;, and the <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-action-plan-2026-27.pdf">action plan</a> gives the NCSC a task on quantum-resistant cryptographic material.</li>
 
 
 
@@ -277,7 +388,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<p class="wp-block-paragraph">The sensible reading of &#8220;no urgent action&#8221; is <em>do not panic-replace things</em>. It is not <em>do nothing</em>. The work that takes years (finding your cryptography) is the same whether the next surprise is quantum, mathematical or a browser deadline. We <a href="https://kaysec.spinsphere.xyz/stop-counting-qubits-start-counting-board-meetings/">argued last month</a> for counting board meetings rather than qubits. There are now fewer comfortable ones left.</p>
+<p class="wp-block-paragraph">The sensible reading of &#8220;no urgent action&#8221; is <em>do not panic-replace things</em>. It is not <em>do nothing</em>. The work that takes years (finding your cryptography) is the same whether the next surprise is quantum, mathematical or a browser deadline. We <a href="https://kaysec.spinsphere.xyz/stop-counting-qubits-start-counting-board-meetings/">argued last month</a> for counting board meetings rather than qubits. There are now fewer comfortable ones left: Bitcoin&#8217;s developers, OpenAI and Anthropic have all given themselves 2027 dates.</p>
 
 
 
@@ -285,7 +396,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<p class="wp-block-paragraph">On 8 December we rescanned the same 118 critical infrastructure targets as in <a href="https://kaysec.spinsphere.xyz/seven-weeks-later-nz-critical-infrastructure-pqc-the-june-2026-update/">June</a>, with the same scanner. <strong>PQC</strong> below means one thing: the server completed a hybrid key exchange (<code>X25519MLKEM768</code>, classical and post-quantum together). That protects recorded traffic against <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">harvest now, decrypt later</a>. It says nothing about certificates, internal systems or stored data.</p>
+<p class="wp-block-paragraph">On 8 December we rescanned the same 118 critical infrastructure targets as in <a href="https://kaysec.spinsphere.xyz/seven-weeks-later-nz-critical-infrastructure-pqc-the-june-2026-update/">June</a>, with the same scanner. Three could not be scanned, the same three as in June: one energy target fails the handshake on its bare domain (its www site works), and two health domains appear to be retired. Percentages are of the 115 that answered, in June as now. <strong>PQC</strong> below means one thing: the server completed a hybrid key exchange (<code>X25519MLKEM768</code>, classical and post-quantum together). That protects recorded traffic against <a href="../2026-08-06-quantum-springtime-harvest-now-decrypt-later/index.html">harvest now, decrypt later</a>. It says nothing about certificates, internal systems or stored data.</p>
 
 
 
@@ -409,7 +520,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<p class="wp-block-paragraph">One TLS handshake to port 443 of one primary domain per organisation, from one location, on one day. It says nothing about systems behind the front door. CDN detection reads web server headers and misses some providers. The certificate and browser-like measurements are new in December. Code and sector-level results are on <a href="https://github.com/spinsphere/nzism-pqc-audit">GitHub</a>. The news picture was checked on 9 December 2026 and is changing daily; claims about unpublished findings cannot be independently verified.</p>
+<p class="wp-block-paragraph">One TLS handshake to port 443 of one primary domain per organisation, from one location, on one day. It says nothing about systems behind the front door. CDN detection reads web server headers and misses some providers. The certificate and browser-like measurements are new in December. Code and sector-level results are on <a href="https://github.com/spinsphere/nzism-pqc-audit">GitHub</a>. The news picture was checked on 9 December 2026 and is changing daily; claims about unpublished findings cannot be independently verified. Events added on 10 December are sourced to the statements and reports linked in the text, apart from the cryptographers&#8217; backlash, which is as described in Marchenkova&#8217;s video.</p>
 
 
 
@@ -446,7 +557,7 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
-<li>DPMC. New Zealand&#8217;s Cyber Security Strategy 2026–30, February 2026. <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf" style="overflow-wrap:anywhere">https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf</a></li>
+<li>DPMC. New Zealand&#8217;s Cyber Security Strategy, 2026 to 2030, February 2026. <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf" style="overflow-wrap:anywhere">https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-strategy-2026-30.pdf</a></li>
 
 
 
@@ -486,11 +597,127 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
+<li>Anastasia Marchenkova. The truth about Anthropic &#8220;breaking encryption&#8221;: is quantum dead? Video, YouTube, December 2026. <a href="https://www.youtube.com/watch?v=kWq9EZRaYmE" style="overflow-wrap:anywhere">https://www.youtube.com/watch?v=kWq9EZRaYmE</a></li>
+
+
+
+<li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Joint statement on transition to post-quantum cryptography, 2 December 2026. <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" style="overflow-wrap:anywhere">https://openai.com/index/joint-statement-post-quantum-cryptography/</a></li>
+
+
+
+<li>CoinDesk. Bitcoin Core developers promise quantum fix proposals by end of January 2027, 3 December 2026. <a href="https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027" style="overflow-wrap:anywhere">https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027</a></li>
+
+
+
+<li>Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille and Tim Ruffing. Joint statement on post-quantum signature prioritization, bitcoindev mailing list, December 2026. <a href="https://groups.google.com/g/bitcoindev/c/5f2hUqD60ic/m/aWdUJXW2CQAJ" style="overflow-wrap:anywhere">https://groups.google.com/g/bitcoindev/c/5f2hUqD60ic/m/aWdUJXW2CQAJ</a></li>
+
+
+
+<li>Antoine Poinsot. Design for a Bitcoin cryptography upgrade, Delving Bitcoin, 7 December 2026. <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" style="overflow-wrap:anywhere">https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338</a></li>
+
+
+
+<li>Scott Aaronson. BQP lives another day!, Shtetl-Optimized, 5 December 2026. <a href="https://scottaaronson.blog/?p=10454" style="overflow-wrap:anywhere">https://scottaaronson.blog/?p=10454</a></li>
+
+
+
+<li>US District Court, Southern District of New York. FTC v. Vyera Pharmaceuticals and Shkreli, opinion and order, 14 January 2022. <a href="https://www.ftc.gov/system/files/documents/cases/865_2022.01.14_opinion_and_order.pdf" style="overflow-wrap:anywhere">https://www.ftc.gov/system/files/documents/cases/865_2022.01.14_opinion_and_order.pdf</a></li>
+
+
+
+<li>US Federal Trade Commission. FTC, states ask federal court to hold Martin Shkreli in contempt for allegedly violating lifetime ban, October 2026. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-ask-federal-court-hold-martin-shkreli-contempt-allegedly-violating-lifetime" style="overflow-wrap:anywhere">https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-ask-federal-court-hold-martin-shkreli-contempt-allegedly-violating-lifetime</a></li>
+
+
+
+<li>NPR. &#8216;Pharma Bro&#8217; Martin Shkreli is ordered to return $64M, barred from drug industry, 14 January 2022. <a href="https://www.npr.org/2022/01/14/1073161736/pharma-bro-martin-shkreli-barred" style="overflow-wrap:anywhere">https://www.npr.org/2022/01/14/1073161736/pharma-bro-martin-shkreli-barred</a></li>
+
+
+
+<li>Ronald Cramer, L&#233;o Ducas, Chris Peikert and Oded Regev. Recovering short generators of principal ideals in cyclotomic rings, Eurocrypt 2016. <a href="https://eprint.iacr.org/2015/313" style="overflow-wrap:anywhere">https://eprint.iacr.org/2015/313</a></li>
+
+
+
+<li>Yilei Chen. Quantum algorithms for lattice problems, April 2024 (withdrawn claim). <a href="https://eprint.iacr.org/2024/555" style="overflow-wrap:anywhere">https://eprint.iacr.org/2024/555</a></li>
+
+
+
 <li>Pete Shadbolt. Panic! at the crypto, 6 December 2026. <a href="https://peteshadbolt.co.uk/writing/panic-at-the-crypto/" style="overflow-wrap:anywhere">https://peteshadbolt.co.uk/writing/panic-at-the-crypto/</a></li>
 
 
 
 <li>Md. Sultanul Arifin and co-author. Who chooses post-quantum? Hybrid key exchange on inbound SMTP, arXiv preprint, December 2026. <a href="https://arxiv.org/abs/2612.10319" style="overflow-wrap:anywhere">https://arxiv.org/abs/2612.10319</a></li>
+
+
+
+<li>Anthropic. formal-math repository (Lean proofs), accessed 9 December 2026. <a href="https://github.com/anthropics/formal-math" style="overflow-wrap:anywhere">https://github.com/anthropics/formal-math</a></li>
+
+
+
+<li>Anthropic. VP vs VNP: notes and proof, November 2026. <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp" style="overflow-wrap:anywhere">https://github.com/anthropics/formal-math/tree/main/vp-vnp</a></li>
+
+
+
+<li>OpenAI. Mathematics results log (history.md), accessed 9 December 2026. <a href="https://github.com/openai/math/blob/main/history.md" style="overflow-wrap:anywhere">https://github.com/openai/math/blob/main/history.md</a></li>
+
+
+
+<li>RNZ. Rumours of encryption breakthrough spark alarm, 1 December 2026. <a href="https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm" style="overflow-wrap:anywhere">https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm</a></li>
+
+
+
+<li>NBC News. Tech giants issue urgent call to advance encryption over AI advances, 3 December 2026. <a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556" style="overflow-wrap:anywhere">https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556</a></li>
+
+
+
+<li>Bruce Schneier. NSA urging rapid transition to post-quantum cryptography, Schneier on Security, 3 December 2026. <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" style="overflow-wrap:anywhere">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></li>
+
+
+
+<li>Cyber Daily. Cyber agencies and big tech agree: the time for post-quantum cryptography is now, 4 December 2026. <a href="https://www.cyberdaily.au/security/14537-cyber-agencies-and-big-tech-agree-the-time-for-post-quantum-cryptography-is-now" style="overflow-wrap:anywhere">https://www.cyberdaily.au/security/14537-cyber-agencies-and-big-tech-agree-the-time-for-post-quantum-cryptography-is-now</a></li>
+
+
+
+<li>FXStreet. Why is crypto falling today? (CoinGlass liquidation data), 5 December 2026. <a href="https://www.fxstreet.com/cryptocurrencies/news/bitcoin-drops-to-45k-as-openai-rumor-sparks-36b-liquidations-202612050111" style="overflow-wrap:anywhere">https://www.fxstreet.com/cryptocurrencies/news/bitcoin-drops-to-45k-as-openai-rumor-sparks-36b-liquidations-202612050111</a></li>
+
+
+
+<li>The Decoder. OpenAI denies Martin Shkreli&#8217;s unsupported claim of a P=BQP proof, 5 December 2026. <a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/" style="overflow-wrap:anywhere">https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/</a></li>
+
+
+
+<li>CNBC (Reuters). NSA is weighing restrictions on AI-powered cryptography work, 6 December 2026. <a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" style="overflow-wrap:anywhere">https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html</a></li>
+
+
+
+<li>Reseller News. NCSC NZ doubles down on post-quantum cryptography transition, 7 December 2026. <a href="https://www.reseller.co.nz/article/4257106/ncsc-nz-doubles-down-on-post-quantum-cryptography-transition.html" style="overflow-wrap:anywhere">https://www.reseller.co.nz/article/4257106/ncsc-nz-doubles-down-on-post-quantum-cryptography-transition.html</a></li>
+
+
+
+<li>DPMC. New Zealand&#8217;s Cyber Security Action Plan, 2026 to 2027, February 2026. <a href="https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-action-plan-2026-27.pdf" style="overflow-wrap:anywhere">https://www.dpmc.govt.nz/sites/default/files/2026-02/nz-cyber-security-action-plan-2026-27.pdf</a></li>
+
+
+
+<li>DPMC. Strengthening the cyber resilience of New Zealand&#8217;s critical infrastructure (discussion document), February 2026. <a href="https://www.dpmc.govt.nz/sites/default/files/2026-03/nz-cyber-security-discussion-doc-feb-2026-v2.pdf" style="overflow-wrap:anywhere">https://www.dpmc.govt.nz/sites/default/files/2026-03/nz-cyber-security-discussion-doc-feb-2026-v2.pdf</a></li>
+
+
+
+<li>RNZ. Government told to prepare for quantum computers able to break encryption, 6 May 2026. <a href="https://www.rnz.co.nz/news/political/594378/government-told-to-prepare-for-quantum-computers-able-to-break-encryption" style="overflow-wrap:anywhere">https://www.rnz.co.nz/news/political/594378/government-told-to-prepare-for-quantum-computers-able-to-break-encryption</a></li>
+
+
+
+<li>Quantum Zeitgeist. Banks lead UK firms in adopting post-quantum key exchange (DuoKey scan), 27 November 2026. <a href="https://quantumzeitgeist.com/cdn-providers-post-quantum-key-exchange/" style="overflow-wrap:anywhere">https://quantumzeitgeist.com/cdn-providers-post-quantum-key-exchange/</a></li>
+
+
+
+<li>Quantum Zeitgeist. BaFin finds banks need action on cryptography, 8 December 2026. <a href="https://quantumzeitgeist.com/bafin-banks-need-action-cryptography/" style="overflow-wrap:anywhere">https://quantumzeitgeist.com/bafin-banks-need-action-cryptography/</a></li>
+
+
+
+<li>FrodoKEM. Project site (parameters and key sizes). <a href="https://frodokem.org/" style="overflow-wrap:anywhere">https://frodokem.org/</a></li>
+
+
+
+<li>Kaysec. nzism-pqc-audit: scanner, target list and sector-level results. <a href="https://github.com/spinsphere/nzism-pqc-audit" style="overflow-wrap:anywhere">https://github.com/spinsphere/nzism-pqc-audit</a></li>
 </ol>
 
 
@@ -507,5 +734,10 @@ h1{line-height:1.2}blockquote{border-left:3px solid #c90;margin-left:0;padding-l
 
 
 
+<p class="kaysec-archive-note wp-block-paragraph"><em>An <a href="https://github.com/spinsphere/nzism-pqc-audit/blob/main/articles/2026-12-08-nothing-is-broken-yet-move-anyway/README.md">archived copy of this article</a>, with its figures, is kept on GitHub alongside the scan data, so it stays available if this site is not.</em></p>
+
+
+
 <p class="kaysec-next-steps wp-block-paragraph">See the <a href="https://kaysec.spinsphere.xyz/#theme-services">readiness snapshot</a>, or run the <a href="https://kaysec.spinsphere.xyz/welcome/">free external posture check</a>.</p>
+
 				</div></article></body></html>

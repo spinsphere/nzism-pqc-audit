@@ -59,3 +59,30 @@ The global scan, July against December 2026, drawn for dark backgrounds. Figures
 "Harvest now, decrypt later" as a sequence of five tests: access, storage, decryptability, shelf life and motive.
 Redrawn for dark backgrounds from the Kaysec article
 [Quantum Springtime](https://kaysec.spinsphere.xyz/quantum-springtime-harvest-now-decrypt-later-a-look-into-how-whos-actually-farming-your-encrypted-data/).
+
+## December 2026 update: the paper's title, one phrase at a time
+
+```
+python3 generate_update.py
+```
+
+Ten more figures, used in the updated Kaysec article
+[Nothing is broken yet. Move anyway.](https://kaysec.spinsphere.xyz/nothing-is-broken-yet-move-anyway/) (10 December
+2026). The phrase-by-phrase structure follows Anastasia Marchenkova's video
+[The Truth About Anthropic "Breaking Encryption": Is Quantum Dead?](https://www.youtube.com/watch?v=kWq9EZRaYmE);
+the drawings and numbers are ours.
+
+| File | Shows |
+|---|---|
+| `telephone-game.svg` | four rumours (23 Nov to 4 Dec 2026) against what was actually there |
+| `title-2-quasi-polynomial.svg` | 2^(0.292n), n^3 and 2^((log n)^2): where they cross, and how constants move the crossing |
+| `title-3-integral-lattices.svg` | whole-number dot products; shortest vector; lattice isomorphism |
+| `title-4-module-lattices.svg` | unstructured (FrodoKEM, 9.6 to 21.5 KB public keys) against blocks (ML-KEM-512, 800 B) |
+| `title-5-small-rank.svg` | ML-KEM k = 2, 3, 4; ML-DSA 4×4, 6×5, 8×7; Falcon rank 2; public-key sizes |
+| `title-6-power-of-two.svg` | 256 halved eight times (the NTT); ML-KEM stops at pairs because q = 3329 |
+| `title-7-cyclotomic-rings.svg` | multiplying by x modulo x^8 + 1: shift, wrap, flip the sign |
+| `galactic-scale.svg` | doubling scale: SHA-1 collision ~2^63, a year of Bitcoin mining ~2^95, best attack on ML-KEM-512 ~2^118, atoms ~2^266, 2^1000 |
+| `attack-knobs.svg` | ML-KEM adds blocks of fixed size; the November attack gains as blocks grow (CIRG) |
+| `cryptography-timeline-r2.svg` | the timeline with 2016 and 2024 lattice results and 3 to 4 December 2026 added |
+
+`lattice-4-structure.svg` is kept above but no longer used by the article.
